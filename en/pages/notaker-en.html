@@ -1,241 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Notaker – Notes and Task Organizer App for Android | JSDev</title>
-  <link rel="canonical" href="https://jsdevmobile.com/en/pages/notemover-en.html" />
-
-  <!-- SEO -->
-  <meta name="description" content="Notaker is an Android app for creating notes, organizing tasks and managing reminders easily. A simple and efficient productivity app developed by JSDev.">
-  <meta name="author" content="JSDev">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FVHCZT452"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8FVHCZT452');
-  </script>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Tahoma, sans-serif;
-    }
-
-    body {
-      background-color: #f4f6f8;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    /* TOPBAR (NO sticky) */
-    .topbar {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 14px;
-      background: linear-gradient(135deg, #1e3c72, #2a5298);
-      color: white;
-    }
-
-    .menu-btn {
-      background: none;
-      border: none;
-      color: white;
-      font-size: 1.4rem;
-      cursor: pointer;
-    }
-
-    .logo {
-      width: 42px;
-      height: 42px;
-    }
-
-    .brand-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    /* MAIN NAV (sticky real) */
-    .main-nav {
-      background: white;
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      padding: 12px;
-      flex-wrap: wrap;
-
-      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 400;
-    }
-
-    .main-nav a {
-      text-decoration: none;
-      color: #2a5298;
-      font-weight: 600;
-    }
-
-    main {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-
-    .card {
-      background-color: white;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-      margin-bottom: 30px;
-    }
-
-    h1 {
-      color: #1e3c72;
-      font-size: 2.2rem;
-      text-align: center;
-      margin-bottom: 15px;
-    }
-
-    h2, h3 {
-      color: #1e3c72;
-      margin-top: 25px;
-    }
-
-    ul {
-      padding-left: 20px;
-      margin-top: 10px;
-    }
-
-    .app-image {
-      max-width: 260px;
-      display: block;
-      margin: 20px auto;
-      border-radius: 12px;
-    }
-
-    .video-container {
-      position: relative;
-      padding-bottom: 56.25%;
-      height: 0;
-      overflow: hidden;
-      border-radius: 12px;
-      margin: 25px 0;
-    }
-
-    .video-container iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 14px 22px;
-      background-color: #1e3c72;
-      color: white;
-      text-decoration: none;
-      border-radius: 10px;
-      font-weight: 600;
-    }
-
-    footer {
-      background-color: #1e3c72;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-      margin-top: 60px;
-    }
-
-    footer a {
-      color: #a9c9ff;
-      text-decoration: none;
-    }
-
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notaker – Private Notes &amp; Secure Notepad App for Android | JSDev</title>
+<meta name="description" content="Organize notes, tasks and lists with Notaker. An Android notes app with AES-256-GCM encryption, biometric lock and encrypted backups.">
+<meta name="author" content="JSDev">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://jsdevmobile.com/en/pages/notaker-en.html">
+<link rel="alternate" hreflang="es" href="/pages/notaker-android-app.html">
+<link rel="alternate" hreflang="en" href="/en/pages/notaker-en.html">
+<link rel="alternate" hreflang="pt-BR" href="/pt/pages/notaker-pt.html">
+<link rel="alternate" hreflang="x-default" href="/en/pages/notaker-en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JSDev">
+<meta property="og:title" content="Notaker – Private Notes &amp; Secure Notepad App for Android | JSDev">
+<meta property="og:description" content="Organize notes, tasks and lists with Notaker. An Android notes app with AES-256-GCM encryption, biometric lock and encrypted backups.">
+<meta property="og:url" content="https://jsdevmobile.com/en/pages/notaker-en.html">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w600-h1200-rw">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Notaker – Private Notes &amp; Secure Notepad App for Android | JSDev">
+<meta name="twitter:description" content="Organize notes, tasks and lists with Notaker. An Android notes app with AES-256-GCM encryption, biometric lock and encrypted backups.">
+<meta name="twitter:image" content="https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w600-h1200-rw">
+<meta name="theme-color" content="#102b55">
+<link rel="preconnect" href="https://play-lh.googleusercontent.com">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preload" as="image" href="https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w600-h1200-rw" fetchpriority="high">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8FVHCZT452"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8FVHCZT452');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Notaker","applicationCategory":"ProductivityApplication","operatingSystem":"Android","description":"Android notes and productivity application with local encryption and task organization.","url":"https://jsdevmobile.com/en/pages/notaker-en.html","downloadUrl":"https://play.google.com/store/apps/details?id=com.jsdev.newnotes","image":"https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w600-h1200-rw","author":{"@type":"Organization","name":"JSDev"},"inLanguage":"en"}</script>
+<style>
+:root{--navy:#102b55;--blue:#2457a6;--blue2:#3678d8;--ink:#17243a;--muted:#64748b;--bg:#f5f8fc;--line:#e4ebf4;--white:#fff;--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}a{color:inherit}.site-header{background:#102b55;color:#fff}.topbar{max-width:1160px;margin:auto;padding:15px 24px;display:flex;align-items:center;gap:12px}.logo{width:40px;height:40px;object-fit:contain}.brand{font-size:1.15rem;font-weight:800;letter-spacing:.02em}.language{margin-left:auto;display:flex;gap:12px;font-size:.88rem}.language a{color:#dbeafe;text-decoration:none}.language a[aria-current=page]{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:5px}.main-nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav-inner{max-width:1160px;margin:auto;padding:12px 24px;display:flex;justify-content:center;gap:26px;flex-wrap:wrap}.main-nav a{text-decoration:none;color:#31527f;font-size:.93rem;font-weight:650}.main-nav a:hover{color:var(--blue2)}main{overflow:hidden}.container{width:min(1120px,calc(100% - 40px));margin:auto}.hero{padding:76px 0 66px;background:radial-gradient(ellipse at 78% 25%,#dceaff 0,transparent 37%),linear-gradient(135deg,#f8fbff,#edf4ff)}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e4efff;color:#2457a6;border:1px solid #d1e2ff;padding:7px 13px;border-radius:999px;font-size:.82rem;font-weight:750}.hero h1{font-size:clamp(2.3rem,5vw,4.25rem);line-height:1.08;letter-spacing:-.045em;color:var(--navy);margin:20px 0}.hero-copy{font-size:1.12rem;color:#52647d;max-width:600px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-radius:12px;padding:14px 21px;font-weight:750;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--blue);color:white;box-shadow:0 9px 22px #2457a633}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d7e2f0}.hero-note{font-size:.85rem;color:#718096;margin-top:16px}.hero-visual{display:flex;justify-content:center;align-items:center;position:relative;min-height:390px}.phone{width:min(270px,75%);padding:9px;background:#101827;border:1px solid #26364d;border-radius:35px;box-shadow:0 28px 65px #17345b35;transform:rotate(2deg)}.phone img{display:block;width:100%;height:auto;border-radius:27px}.floating-tag{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px #17345b18;font-size:.85rem;font-weight:750;color:#29476e}.tag-top{top:38px;right:0}.tag-bottom{bottom:38px;left:0}.trust-strip{background:#fff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:22px 0}.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;color:#425875;font-size:.9rem;font-weight:650;text-align:center}.trust-icon{font-size:1.25rem}.section{padding:78px 0}.section-white{background:#fff}.section-heading{text-align:center;max-width:720px;margin:0 auto 42px}.kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem}.section h2{font-size:clamp(1.8rem,3vw,2.65rem);line-height:1.2;letter-spacing:-.03em;color:var(--navy);margin:10px 0 13px}.section-heading p{color:var(--muted);margin:0}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 5px 20px #1b3a6208}.section-white .feature{background:#f9fbfe}.feature-icon{width:46px;height:46px;border-radius:14px;background:#e8f1ff;display:grid;place-items:center;font-size:1.35rem}.feature h3{color:var(--navy);margin:15px 0 7px;font-size:1.08rem}.feature p{color:var(--muted);margin:0;font-size:.94rem}.security-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center;background:#102b55;color:#fff;border-radius:26px;padding:clamp(28px,5vw,55px)}.security-panel h2{color:#fff}.security-panel p{color:#d2def0}.security-list{display:grid;grid-template-columns:1fr 1fr;gap:17px}.security-point{display:flex;gap:11px;align-items:flex-start}.security-point span{color:#8fbdff;font-size:1.2rem}.security-point strong{display:block;font-size:.94rem}.security-point small{display:block;color:#c1d0e4;margin-top:3px}.organize-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.organize-copy p{color:var(--muted)}.check-list{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}.check-list li{display:flex;gap:10px;align-items:flex-start}.check-list li:before{content:"✓";display:grid;place-items:center;flex:0 0 23px;height:23px;background:#e4f3eb;color:#17804b;border-radius:50%;font-weight:900;font-size:.82rem}.visual-card{background:linear-gradient(145deg,#e7f0ff,#f8fbff);border:1px solid #dce8f8;border-radius:24px;padding:34px;text-align:center}.visual-card .big-icon{font-size:4.5rem}.visual-card strong{display:block;color:var(--navy);font-size:1.15rem;margin-top:12px}.visual-card p{color:var(--muted);font-size:.92rem}.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:850px;margin:auto}.plan{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}.plan.pro{border:2px solid #8ab7f6;box-shadow:0 14px 35px #2457a615}.plan h3{margin:0;color:var(--navy);font-size:1.25rem}.plan p{color:var(--muted);font-size:.92rem}.plan ul{padding-left:20px;color:#425875}.plan-label{display:inline-block;color:#2457a6;background:#e8f1ff;padding:5px 10px;border-radius:999px;font-size:.76rem;font-weight:800;margin-bottom:12px}.video-wrap{max-width:380px;margin:0 auto;border-radius:22px;overflow:hidden;background:#111;box-shadow:0 18px 40px #102b5522;aspect-ratio:9/16}.video-wrap iframe{width:100%;height:100%;border:0}.faq{max-width:820px;margin:auto;display:grid;gap:12px}.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 21px}.faq summary{cursor:pointer;color:var(--navy);font-weight:750}.faq details p{color:var(--muted);margin:12px 0 0}.final-cta{background:linear-gradient(135deg,#102b55,#2457a6);color:#fff;border-radius:25px;text-align:center;padding:48px 25px}.final-cta h2{color:#fff;margin:0 0 10px}.final-cta p{color:#d9e6f8;margin:0 auto 22px;max-width:600px}.final-cta .btn{background:#fff;color:#173b70}.site-footer{background:#0b1f3d;color:#d7e3f3;padding:30px 20px;text-align:center}.site-footer p{margin:5px}.site-footer a{color:#a9c9ff;text-decoration:none}.footer-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:.9rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:760px){.topbar{padding:12px 18px}.nav-inner{gap:12px 18px;padding:11px 15px}.hero{padding:48px 0}.hero-grid,.security-panel,.organize-grid{grid-template-columns:1fr;gap:30px}.hero-visual{min-height:330px}.phone{width:220px}.tag-top{right:2%}.tag-bottom{left:2%}.trust-grid{grid-template-columns:1fr 1fr;gap:18px}.trust-item{font-size:.82rem}.feature-grid{grid-template-columns:1fr 1fr}.security-list{grid-template-columns:1fr 1fr}.section{padding:58px 0}.plans{grid-template-columns:1fr}.container{width:min(100% - 30px,1120px)}}
+@media(max-width:460px){.feature-grid{grid-template-columns:1fr}.hero h1{font-size:2.45rem}.hero-copy{font-size:1rem}.hero-actions .btn{width:100%}.security-list{grid-template-columns:1fr}.floating-tag{font-size:.76rem;padding:9px 11px}.hero-visual{min-height:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
 </head>
-
 <body>
-
-<header class="topbar">
-  <img src="../../assets/img/web2.png" alt="JSDev Logo" class="logo">
-  <span class="brand-title">JSDev</span>
-</header>
-
-<nav class="main-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
-  <a href="../index.html#sobre">About</a>
-  <a href="../index.html#apps">Projects</a>
-  <a href="services.html">Services</a>
-  <a href="../index.html#contacto">Contact</a>
-</nav>
-
+<header class="site-header"><div class="topbar"><img src="../../assets/img/web2.png" alt="JSDev" class="logo" width="40" height="40"><span class="brand">JSDev</span><div class="language" aria-label="Language"><a href="/pages/notaker-android-app.html">ES</a><a href="/en/pages/notaker-en.html" aria-current="page">EN</a><a href="/pt/pages/notaker-pt.html">PT</a></div></div></header>
+<nav class="main-nav" aria-label="Main navigation"><div class="nav-inner"><a href="../index.html">Home</a><a href="../index.html#sobre">About</a><a href="../index.html#apps">Projects</a><a href="services.html">Services</a><a href="../index.html#contacto">Contact</a></div></nav>
 <main>
-  <article class="card">
-    <h1>Notaker – Notes, Tasks and Reminder Organizer</h1>
-
-    <img
-      src="https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w240-h480-rw"
-      alt="Screenshot of the Notaker Android app"
-      class="app-image"
-    >
-
-    <h2>Simple Notes and Task Manager for Android</h2>
-    <p>
-    Notaker helps you organize notes, task lists and reminders in one place.
-    Its simple design and manual note reordering feature make it a practical
-    productivity tool for everyday use.
-    </p>
-
-    <h3>Main Features</h3>
-    <ul>
-      <li>Fast note creation and editing</li>
-      <li>Manual note reordering using arrows</li>
-      <li>Task lists and reminders</li>
-      <li>Clean and customizable interface</li>
-    </ul>
-
-    <h3>Why Choose Notaker?</h3>
-    <p>
-      NoteMover allows you to manually reorder notes, a feature rarely found
-      in other note apps, providing a flexible and practical experience for
-      everyday productivity.
-    </p>
-
-    <a
-      href="https://play.google.com/store/apps/details?id=com.jsdev.newnotes"
-      target="_blank"
-      rel="noopener"
-      class="button">
-      Download on Google Play
-    </a>
-  </article>
+<section class="hero"><div class="container hero-grid"><div><span class="eyebrow">✦ Notes and productivity for Android</span><h1>Your notes, organized and protected.</h1><p class="hero-copy">Notaker combines a practical notepad with organization tools and privacy features, so you can keep your ideas close and your personal information protected.</p><div class="hero-actions"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.jsdev.newnotes" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play" aria-hidden="true"></i>Download for free</a><a class="btn btn-secondary" href="#funciones">Explore features</a></div><p class="hero-note">Available for Android · No account required</p></div><div class="hero-visual"><div class="floating-tag tag-top">🔒 Privacy first</div><div class="phone"><img src="https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w600-h1200-rw" alt="Notaker Android notes app screenshot" width="600" height="1200" fetchpriority="high"></div><div class="floating-tag tag-bottom">✦ Flexible organization</div></div></div></section>
+<section class="trust-strip" aria-label="Privacy and security highlights"><div class="container trust-grid"><div class="trust-item"><span class="trust-icon">🛡️</span>AES-256-GCM encryption</div><div class="trust-item"><span class="trust-icon">🔐</span>Biometric lock</div><div class="trust-item"><span class="trust-icon">☁️</span>Encrypted backups</div><div class="trust-item"><span class="trust-icon">👤</span>No account required</div></div></section>
+<section class="section" id="funciones"><div class="container"><div class="section-heading"><span class="kicker">Notes and productivity for Android</span><h2>Everything you need to organize your ideas</h2><p>Create notes, build lists and keep your information organized with a simple, customizable app.</p></div><div class="feature-grid"><article class="feature"><div class="feature-icon" aria-hidden="true">✍️</div><h3>Quick notes</h3><p>Create, edit and review notes in a clear interface designed for everyday use.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">☑️</div><h3>Lists and tasks</h3><p>Keep track of to-dos and reminders so your activities stay within reach.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">↕️</div><h3>Manual sorting</h3><p>Reorder your notes with manual controls and keep them in the order that works for you.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">📁</div><h3>Folders</h3><p>Group notes by topic or project to make them easier to find.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">🎨</div><h3>Customization</h3><p>Tailor the experience with visual options and organization tools available in Pro.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">🔎</div><h3>Easy access</h3><p>Find and review your information with tools designed to make everyday use simpler.</p></article></div></div></section>
+<section class="section section-white"><div class="container"><div class="security-panel"><div><span class="kicker" style="color:#9cc5ff">Privacy comes first</span><h2>Your notes are personal. Their protection should be, too.</h2><p>Notaker is designed to help you keep control of your notes, with local encryption and additional protection options.</p></div><div class="security-list"><div class="security-point"><span aria-hidden="true">✓</span><div><strong>AES-256-GCM encryption</strong><small>Cryptographic protection for notes stored locally.</small></div></div><div class="security-point"><span aria-hidden="true">✓</span><div><strong>Biometric lock</strong><small>Add an extra layer of protection when accessing the app.</small></div></div><div class="security-point"><span aria-hidden="true">✓</span><div><strong>No account required</strong><small>Start using Notaker without signing up or creating a profile.</small></div></div><div class="security-point"><span aria-hidden="true">✓</span><div><strong>Encrypted Google Drive backup</strong><small>Create encrypted backups so you can preserve and restore your notes.</small></div></div></div></div></div></section>
+<section class="section"><div class="container organize-grid"><div class="organize-copy"><span class="kicker">Organize your way</span><h2>Everyone organizes ideas differently.</h2><p>Notaker lets you stay in control of how your notes are arranged. Use folders and lists to separate ideas, tasks and reminders without making your routine complicated.</p><ul class="check-list"><li>Simple note creation and editing</li><li>Manual reordering controls</li><li>Task lists and reminders</li><li>Additional organization options with Notaker Pro</li></ul><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.jsdev.newnotes" target="_blank" rel="noopener noreferrer">Download for free</a></div><div class="visual-card"><div class="big-icon" aria-hidden="true">🗂️</div><strong>A place for every idea</strong><p>Notes, lists and folders organized from your Android device.</p></div></div></section>
+<section class="section section-white"><div class="container"><div class="section-heading"><span class="kicker">Choose how to use it</span><h2>Start free. Upgrade when you need more.</h2><p>Notaker offers a free experience and a one-time Pro purchase, with no subscriptions.</p></div><div class="plans"><article class="plan"><span class="plan-label">Free</span><h3>Free</h3><p>The essential tools to start organizing your notes.</p><ul><li>Create and edit notes</li><li>Basic folder organization</li><li>Lists and reminders</li></ul></article><article class="plan pro"><span class="plan-label">PRO</span><h3>Notaker Pro</h3><p>More tools for people who want to customize and expand their organization.</p><ul><li>Unlimited folders</li><li>Widget for quick access to notes</li><li>PDF and TXT export</li><li>More color and search options</li></ul><strong>One-time purchase · No subscription</strong></article></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><span class="kicker">See Notaker in action</span><h2>See Notaker in action</h2><p>Take a look at the app and see how you can organize your notes.</p></div><div class="video-wrap"><iframe src="https://www.instagram.com/reel/DXSnjePD3Ex/embed" title="See Notaker in action" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div></div></section>
+<section class="section section-white"><div class="container"><div class="section-heading"><span class="kicker">Frequently asked questions</span><h2>What you should know about Notaker</h2></div><div class="faq"><details><summary>Is Notaker free?</summary><p>Yes. You can download Notaker for free and use its essential features. Notaker Pro is also available as a one-time purchase with additional organization options.</p></details><details><summary>Are my notes protected?</summary><p>Notaker uses AES-256-GCM encryption to protect notes stored locally and offers biometric app locking.</p></details><details><summary>Do I need an account?</summary><p>No. You can use the app's features without creating an account.</p></details><details><summary>Can I back up my notes?</summary><p>Yes. Notaker supports encrypted backups in Google Drive so you can preserve and restore your information.</p></details><details><summary>Does Notaker Pro require a subscription?</summary><p>No. Notaker Pro is offered as a one-time purchase, not a recurring subscription.</p></details></div></div></section>
+<section class="section"><div class="container"><div class="final-cta"><h2>Give your ideas a place.</h2><p>Download Notaker and start organizing your notes, tasks and reminders on Android.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.jsdev.newnotes" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play" aria-hidden="true"></i>Get it on Google Play</a></div></div></section>
 </main>
-
-<footer>
-  <p>© <span id="year"></span> JSDev – Android App & Web Development</p>
-  <p>
-  <a href="privacy.html">Privacy Policy</a>
-</p>
-</footer>
-
-<script>    document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-<script>    document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-</body>
-</html>
+<footer class="site-footer"><p>© <span id="year"></span> JSDev · Android app and website development</p><div class="footer-links"><a href="privacy.html">Privacy policy</a><a href="../index.html">JSDev</a></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
