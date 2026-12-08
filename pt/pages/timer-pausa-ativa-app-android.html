@@ -1,335 +1,50 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Timer Pausa Ativa – App de lembretes para estudar e trabalhar | JSDev</title>
-
-  <!-- SEO -->
-  <meta name="description" content="Timer Pausa Ativa é um app Android com lembretes de pausas, hidratação e movimento para estudar ou trabalhar. Reduza o sedentarismo e melhore seus hábitos diários.">
-  <meta name="keywords" content="timer pausa ativa, lembrete de pausa, lembrete de água, app produtividade, app saúde android, evitar sedentarismo, pausas no trabalho">
-  <link rel="canonical" href="https://jsdevmobile.com/pt/pages/timer-pausa-ativa-app-android.html">
-  <meta name="author" content="JSDev">
-  <meta name="robots" content="index, follow">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Timer Pausa Ativa – Lembretes para se mover e beber água">
-  <meta property="og:description" content="Temporizador de pausas para estudar e trabalhar. Lembretes de água, movimento e bem-estar diário.">
-  <meta property="og:image" content="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w240-h480-rw">
-  <meta property="og:url" content="https://play.google.com/store/apps/details?id=com.jsdev.timer.activebreak">
-  <meta property="og:type" content="website">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Timer Pausa Ativa – Bem-estar e produtividade">
-  <meta name="twitter:description" content="App Android para pausas ativas, hidratação e redução do sedentarismo.">
-  <meta name="twitter:image" content="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w240-h480-rw">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FVHCZT452"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8FVHCZT452');
-  </script>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Tahoma, sans-serif;
-    }
-
-    body {
-      background-color: #f4f6f8;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    /* TOPBAR */
-    .topbar {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 14px;
-      background: linear-gradient(135deg, #1e3c72, #2a5298);
-      color: white;
-    }
-
-    .logo {
-      width: 42px;
-      height: 42px;
-    }
-
-    .brand-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    /* MAIN NAV */
-    .main-nav {
-      background: white;
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      padding: 12px;
-      flex-wrap: wrap;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 400;
-    }
-
-    .main-nav a {
-      text-decoration: none;
-      color: #2a5298;
-      font-weight: 600;
-    }
-
-    main {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-
-    .card {
-      background-color: white;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    }
-
-    h1 {
-      color: #1e3c72;
-      font-size: clamp(1.6rem, 3vw, 2rem);
-      text-align: center;
-      margin-bottom: 15px;
-    }
-
-    h2, h3 {
-      color: #1e3c72;
-      margin-top: 25px;
-    }
-
-    ul {
-      padding-left: 20px;
-      margin-top: 10px;
-    }
-
-    .app-image {
-      max-width: 260px;
-      display: block;
-      margin: 20px auto;
-      border-radius: 20px;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 14px 22px;
-      background-color: #1e3c72;
-      color: white;
-      text-decoration: none;
-      border-radius: 10px;
-      font-weight: 600;
-    }
-
-    footer {
-      background-color: #1e3c72;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-      margin-top: 60px;
-    }
-
-    footer a {
-      color: #a9c9ff;
-      text-decoration: none;
-    }
-
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timer Pausa Ativa: lembretes para se movimentar, beber água e descansar | JSDev</title>
+<meta name="description" content="Inclua pausas ativas na sua rotina com o Timer Pausa Ativa. Temporizadores e lembretes de hidratação e movimento para estudar ou trabalhar no Android.">
+<meta name="author" content="JSDev">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://jsdevmobile.com/pt/pages/timer-pausa-ativa-app-android.html">
+<link rel="alternate" hreflang="es" href="https://jsdevmobile.com/pages/timer-pausa-activa-app-android.html">
+<link rel="alternate" hreflang="en" href="https://jsdevmobile.com/en/pages/timer-active-break-android-app.html">
+<link rel="alternate" hreflang="pt-BR" href="https://jsdevmobile.com/pt/pages/timer-pausa-ativa-app-android.html">
+<link rel="alternate" hreflang="x-default" href="https://jsdevmobile.com/en/pages/timer-active-break-android-app.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JSDev">
+<meta property="og:title" content="Timer Pausa Ativa: lembretes para se movimentar, beber água e descansar | JSDev">
+<meta property="og:description" content="Inclua pausas ativas na sua rotina com o Timer Pausa Ativa. Temporizadores e lembretes de hidratação e movimento para estudar ou trabalhar no Android.">
+<meta property="og:url" content="https://jsdevmobile.com/pt/pages/timer-pausa-ativa-app-android.html">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w600-h1200-rw">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Timer Pausa Ativa: lembretes para se movimentar, beber água e descansar | JSDev">
+<meta name="twitter:description" content="Inclua pausas ativas na sua rotina com o Timer Pausa Ativa. Temporizadores e lembretes de hidratação e movimento para estudar ou trabalhar no Android.">
+<meta name="twitter:image" content="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w600-h1200-rw">
+<meta name="theme-color" content="#102b55">
+<link rel="preconnect" href="https://play-lh.googleusercontent.com">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preload" as="image" href="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w600-h1200-rw" fetchpriority="high">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8FVHCZT452"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8FVHCZT452');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Timer Pausa Ativa","applicationCategory":"HealthApplication","operatingSystem":"Android","description":"Inclua pausas ativas na sua rotina com o Timer Pausa Ativa. Temporizadores e lembretes de hidratação e movimento para estudar ou trabalhar no Android.","url":"https://jsdevmobile.com/pt/pages/timer-pausa-ativa-app-android.html","downloadUrl":"https://play.google.com/store/apps/details?id=com.jsdev.timer.activebreak","image":"https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w600-h1200-rw","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"JSDev"},"inLanguage":"pt-BR"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é o Timer Pausa Ativa?","acceptedAnswer":{"@type":"Answer","text":"É um aplicativo Android com temporizadores e lembretes para fazer pausas, beber água e se movimentar durante o estudo ou trabalho."}},{"@type":"Question","name":"Posso usar para estudar e trabalhar?","acceptedAnswer":{"@type":"Answer","text":"Sim. Ele foi pensado para acompanhar sessões de estudo, trabalho remoto e outras atividades que envolvem ficar sentado por muito tempo."}},{"@type":"Question","name":"Posso personalizar os intervalos?","acceptedAnswer":{"@type":"Answer","text":"Sim. O aplicativo inclui um temporizador personalizável para adaptar os intervalos às suas preferências."}},{"@type":"Question","name":"O app lembra de beber água e se movimentar?","acceptedAnswer":{"@type":"Answer","text":"Sim. Ele inclui lembretes de hidratação e movimento, além dos temporizadores de pausa."}},{"@type":"Question","name":"O Timer Pausa Ativa é grátis?","acceptedAnswer":{"@type":"Answer","text":"Você pode baixar o Timer Pausa Ativa gratuitamente no Google Play para dispositivos Android."}}]}</script>
+<style>:root{--navy:#102b55;--blue:#2457a6;--blue2:#3678d8;--ink:#17243a;--muted:#64748b;--bg:#f5f8fc;--line:#e4ebf4}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}a{color:inherit}.site-header{background:#102b55;color:#fff}.topbar{max-width:1160px;margin:auto;padding:15px 24px;display:flex;align-items:center;gap:12px}.logo{width:40px;height:40px;object-fit:contain}.brand{font-size:1.15rem;font-weight:800;letter-spacing:.02em}.language{margin-left:auto;display:flex;gap:12px;font-size:.88rem}.language a{color:#dbeafe;text-decoration:none}.language a[aria-current=page]{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:5px}.main-nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav-inner{max-width:1160px;margin:auto;padding:12px 24px;display:flex;justify-content:center;gap:26px;flex-wrap:wrap}.main-nav a{text-decoration:none;color:#31527f;font-size:.93rem;font-weight:650}.main-nav a:hover{color:var(--blue2)}main{overflow:hidden}.container{width:min(1120px,calc(100% - 40px));margin:auto}.hero{padding:76px 0 66px;background:radial-gradient(ellipse at 78% 25%,#dceaff 0,transparent 37%),linear-gradient(135deg,#f8fbff,#edf4ff)}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e4efff;color:#2457a6;border:1px solid #d1e2ff;padding:7px 13px;border-radius:999px;font-size:.82rem;font-weight:750}.hero h1{font-size:clamp(2.3rem,5vw,4.1rem);line-height:1.08;letter-spacing:-.045em;color:var(--navy);margin:20px 0}.hero-copy{font-size:1.12rem;color:#52647d;max-width:600px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-radius:12px;padding:14px 21px;font-weight:750;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--blue);color:#fff;box-shadow:0 9px 22px #2457a633}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d7e2f0}.hero-note{font-size:.85rem;color:#718096;margin-top:16px}.hero-visual{display:flex;justify-content:center;align-items:center;position:relative;isolation:isolate;min-height:390px}.phone{position:relative;z-index:1;width:min(270px,75%);padding:9px;background:#101827;border:1px solid #26364d;border-radius:35px;box-shadow:0 28px 65px #17345b35;transform:rotate(2deg)}.phone img{display:block;width:100%;height:auto;border-radius:27px}.floating-tag{position:absolute;z-index:2;max-width:calc(50% - 10px);white-space:normal;line-height:1.35;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px #17345b18;font-size:.85rem;font-weight:750;color:#29476e}.tag-top{top:38px;right:0}.tag-bottom{bottom:38px;left:0}.trust-strip{background:#fff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:22px 0}.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;color:#425875;font-size:.9rem;font-weight:650;text-align:center}.trust-icon{font-size:1.25rem}.section{padding:78px 0}.section-white{background:#fff}.section-heading{text-align:center;max-width:740px;margin:0 auto 42px}.kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem}.section h2{font-size:clamp(1.8rem,3vw,2.65rem);line-height:1.2;letter-spacing:-.03em;color:var(--navy);margin:10px 0 13px}.section-heading p{color:var(--muted);margin:0}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 5px 20px #1b3a6208}.section-white .feature{background:#f9fbfe}.feature-icon{width:46px;height:46px;border-radius:14px;background:#e8f1ff;display:grid;place-items:center;font-size:1.35rem}.feature h3{color:var(--navy);margin:15px 0 7px;font-size:1.08rem}.feature p{color:var(--muted);margin:0;font-size:.94rem}.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.why-copy p{color:var(--muted)}.check-list{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}.check-list li{display:flex;gap:10px;align-items:flex-start}.check-list li:before{content:"✓";display:grid;place-items:center;flex:0 0 23px;height:23px;background:#e4f3eb;color:#17804b;border-radius:50%;font-weight:900;font-size:.82rem}.visual-card{background:linear-gradient(145deg,#e7f0ff,#f8fbff);border:1px solid #dce8f8;border-radius:24px;padding:34px;text-align:center}.visual-card .big-icon{font-size:4.5rem}.visual-card strong{display:block;color:var(--navy);font-size:1.15rem;margin-top:12px}.visual-card p{color:var(--muted);font-size:.92rem}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.step-number{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#e8f1ff;color:var(--blue);font-weight:850}.step h3{color:var(--navy);margin:14px 0 6px}.step p{color:var(--muted);margin:0;font-size:.94rem}.faq{max-width:820px;margin:auto;display:grid;gap:12px}.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 21px}.faq summary{cursor:pointer;color:var(--navy);font-weight:750}.faq details p{color:var(--muted);margin:12px 0 0}.final-cta{background:linear-gradient(135deg,#102b55,#2457a6);color:#fff;border-radius:25px;text-align:center;padding:48px 25px}.final-cta h2{color:#fff;margin:0 0 10px}.final-cta p{color:#d9e6f8;margin:0 auto 22px;max-width:620px}.final-cta .btn{background:#fff;color:#173b70}.site-footer{background:#0b1f3d;color:#d7e3f3;padding:30px 20px;text-align:center}.site-footer p{margin:5px}.site-footer a{color:#a9c9ff;text-decoration:none}.footer-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:.9rem}@media(max-width:800px){.hero{padding:55px 0}.hero-grid,.why-grid{grid-template-columns:1fr;gap:30px}.hero-copy{font-size:1rem}.hero-visual{min-height:340px}.phone{width:220px}.trust-grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.section{padding:58px 0}}@media(max-width:520px){.container{width:min(100% - 30px,1120px)}.topbar{padding:12px 16px}.nav-inner{gap:14px;padding:11px 12px}.main-nav a{font-size:.85rem}.hero h1{font-size:2.35rem}.hero-visual{min-height:310px}.phone{width:195px}.floating-tag{font-size:.75rem;padding:9px 11px}.tag-top{top:22px}.tag-bottom{bottom:22px}.feature-grid{grid-template-columns:1fr}.trust-item{font-size:.82rem}.section{padding:50px 0}.final-cta{padding:35px 20px}}</style>
 </head>
-
 <body>
-
-<header class="topbar">
-  <img src="../../assets/img/web2.png" alt="Logo JSDev" class="logo">
-  <span class="brand-title">JSDev</span>
-</header>
-
-<nav class="main-nav" aria-label="Navegação principal">
-  <a href="../index.html">Início</a>
-  <a href="../index.html#sobre">Sobre mim</a>
-  <a href="../index.html#apps">Projetos</a>
-  <a href="servicos.html">Serviços</a>
-  <a href="../index.html#contacto">Contato</a>
-</nav>
-
+<header class="site-header"><div class="topbar"><img src="../../assets/img/web2.png" alt="JSDev" class="logo" width="40" height="40"><span class="brand">JSDev</span><div class="language" aria-label="Language"><a href="/pages/timer-pausa-activa-app-android.html" >ES</a><a href="/en/pages/timer-active-break-android-app.html" >EN</a><a href="/pt/pages/timer-pausa-ativa-app-android.html" aria-current="page">PT</a></div></div></header>
+<nav class="main-nav" aria-label="Main navigation"><div class="nav-inner"><a href="../index.html">Início</a><a href="../index.html#apps">Projetos</a><a href="servicos.html">Serviços</a><a href="../index.html#contacto">Contato</a></div></nav>
 <main>
-  <article class="card">
-    <h1>Timer Pausa Ativa – App de lembretes para estudar e trabalhar</h1>
-
-    <img
-      src="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w240-h480-rw"
-      alt="Ícone do app Timer Pausa Ativa para Android"
-      class="app-image"
-      loading="lazy"
-    >
-
-    <h2>O que é o Timer Pausa Ativa?</h2>
-    <p>
-      <strong>Timer Pausa Ativa</strong> é um aplicativo Android criado para ajudar a reduzir o sedentarismo durante estudos,
-      home office ou longas horas em frente à tela. Ele usa lembretes programados para ajudar você a beber água,
-      se movimentar e fazer pausas saudáveis ao longo do dia.
-    </p>
-
-    <h3>Principais recursos</h3>
-    <ul>
-      <li>Temporizadores automáticos de pausa</li>
-      <li>Lembretes para beber água</li>
-      <li>Lembretes para se movimentar</li>
-      <li>Temporizador personalizado</li>
-      <li>Modo escuro</li>
-      <li>Notificações simples e confiáveis</li>
-    </ul>
-
-    <p>
-      Ideal para estudantes, pessoas em home office e qualquer pessoa
-      que queira criar hábitos mais saudáveis durante longos períodos sentada.
-    </p>
-
-    <a class="button">
-      Baixar grátis
-    </a>
-
-<section>
-
-<h2>Por que fazer pausas ativas durante o dia?</h2>
-
-<p>
-Passar muitas horas sentado pode afetar a postura, aumentar o cansaço
-e diminuir a concentração. As pausas ativas ajudam a manter o corpo em movimento
-e melhorar o bem-estar geral.
-</p>
-
-<p>
-Fazer pequenas pausas durante o estudo ou trabalho também pode melhorar
-a produtividade e reduzir desconfortos físicos relacionados ao sedentarismo.
-</p>
-
-<p>
-<strong>Timer Pausa Ativa</strong> ajuda você a criar hábitos mais saudáveis
-com lembretes automáticos de movimento e hidratação.
-</p>
-
-<h2>Benefícios das pausas ativas</h2>
-
-<ul>
-<li>Reduz o sedentarismo</li>
-<li>Melhora a postura</li>
-<li>Ajuda na hidratação</li>
-<li>Ajuda a reduzir o cansaço mental</li>
-<li>Melhora a produtividade</li>
-</ul>
-
-</section>
-
-<section>
-
-<h2>Perguntas frequentes</h2>
-
-<h3>Com que frequência devo fazer uma pausa ativa?</h3>
-<p>
-Muitos especialistas recomendam fazer pausas curtas a cada 30 a 60 minutos
-quando você permanece sentado por muito tempo.
-</p>
-
-<h3>As pausas ativas melhoram a produtividade?</h3>
-<p>
-Sim. Fazer pequenas pausas ajuda a manter o foco e reduzir o cansaço.
-</p>
-
-<h3>O app serve para estudar e trabalhar?</h3>
-<p>
-Sim. O Timer Pausa Ativa foi criado para acompanhar longas sessões de estudo,
-rotinas de home office e trabalho em escritório.
-</p>
-
-</section>
-
-  </article>
+<section class="hero"><div class="container hero-grid"><div><span class="eyebrow"><span aria-hidden="true">✦</span>Pequenas pausas. Hábitos melhores.</span><h1>Faça uma pausa. Movimente-se. Volte com energia.</h1><p class="hero-copy">Um temporizador simples para lembrar você de sair um pouco da tela. Organize pausas, beba água e inclua movimento durante as horas de estudo ou trabalho.</p><div class="hero-actions"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.jsdev.timer.activebreak" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play" aria-hidden="true"></i>Baixar grátis</a><a class="btn btn-secondary" href="#features">Conheça os recursos</a></div><p class="hero-note">Disponível gratuitamente no Google Play para Android.</p></div><div class="hero-visual"><div class="floating-tag tag-top">⏱️ Hora de se movimentar</div><div class="phone"><img src="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w600-h1200-rw" alt="Timer Pausa Ativa Android app icon" width="600" height="1200" fetchpriority="high"></div><div class="floating-tag tag-bottom">💧 Lembrete para beber água</div></div></div></section>
+<section class="trust-strip"><div class="container trust-grid"><div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span>Pausas programadas</div><div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span>Hidratação</div><div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span>Movimento diário</div><div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span>Temporizador personalizável</div></div></section>
+<section class="section" id="features"><div class="container"><div class="section-heading"><span class="kicker">Tudo em um só app</span><h2>Lembretes simples para uma rotina mais ativa</h2><p>O Timer Pausa Ativa ajuda você a interromper longos períodos diante da tela com avisos que acompanham seu ritmo.</p></div><div class="feature-grid"><article class="feature"><div class="feature-icon" aria-hidden="true">⏱️</div><h3>Temporizador de pausas</h3><p>Configure intervalos para receber lembretes e fazer pequenas pausas ao longo do dia.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">💧</div><h3>Lembretes para beber água</h3><p>Receba avisos para lembrar de beber água enquanto estuda ou trabalha.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">🚶</div><h3>Lembretes para se movimentar</h3><p>Reserve momentos para levantar, mudar de posição e movimentar o corpo.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">⚙️</div><h3>Temporizador personalizável</h3><p>Adapte os intervalos de pausa à sua rotina e à sua forma de se organizar.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">🌙</div><h3>Modo escuro</h3><p>Escolha uma interface mais confortável para usar o aplicativo em ambientes com pouca luz.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">🔔</div><h3>Notificações</h3><p>Receba avisos diretamente no dispositivo sem precisar ficar olhando o aplicativo.</p></article></div></div></section>
+<section class="section section-white"><div class="container why-grid"><div class="why-copy"><span class="kicker">Por que fazer pausas?</span><h2>Interrompa longos períodos sentado</h2><p>Quando você estuda ou trabalha por horas, é fácil esquecer de levantar ou beber água. Pequenas pausas podem ajudar a mudar de posição, descansar a mente e manter uma rotina mais equilibrada.</p><ul class="check-list"><li>Interrompa períodos prolongados sentado.</li><li>Lembre-se de beber água durante o dia.</li><li>Descanse a visão e mude de posição.</li><li>Adapte os intervalos à sua rotina.</li></ul></div><div class="visual-card"><div class="big-icon" aria-hidden="true">🌿</div><strong>Seu lembrete para fazer uma pausa</strong><p>Uma pequena notificação pode ajudar a incluir movimento e hidratação na rotina.</p></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><span class="kicker">Comece em poucos passos</span><h2>Uma maneira simples de incluir pausas no seu dia</h2></div><div class="steps"><article class="step"><span class="step-number">1</span><h3>Configure</h3><p>Escolha os intervalos e o temporizador que melhor combinam com sua rotina.</p></article><article class="step"><span class="step-number">2</span><h3>Continue sua atividade</h3><p>Estude ou trabalhe enquanto o app lembra você quando fazer uma pausa.</p></article><article class="step"><span class="step-number">3</span><h3>Faça uma pausa</h3><p>Levante, movimente-se ou beba água antes de voltar à atividade.</p></article></div></div></section>
+<section class="section section-white" id="faq"><div class="container"><div class="section-heading"><span class="kicker">Perguntas frequentes</span><h2>Perguntas frequentes</h2></div><div class="faq"><details><summary>O que é o Timer Pausa Ativa?</summary><p>É um aplicativo Android com temporizadores e lembretes para fazer pausas, beber água e se movimentar durante o estudo ou trabalho.</p></details><details><summary>Posso usar para estudar e trabalhar?</summary><p>Sim. Ele foi pensado para acompanhar sessões de estudo, trabalho remoto e outras atividades que envolvem ficar sentado por muito tempo.</p></details><details><summary>Posso personalizar os intervalos?</summary><p>Sim. O aplicativo inclui um temporizador personalizável para adaptar os intervalos às suas preferências.</p></details><details><summary>O app lembra de beber água e se movimentar?</summary><p>Sim. Ele inclui lembretes de hidratação e movimento, além dos temporizadores de pausa.</p></details><details><summary>O Timer Pausa Ativa é grátis?</summary><p>Você pode baixar o Timer Pausa Ativa gratuitamente no Google Play para dispositivos Android.</p></details></div></div></section>
+<section class="section"><div class="container"><div class="final-cta"><h2>Sua próxima pausa começa aqui</h2><p>Baixe o Timer Pausa Ativa e inclua lembretes de movimento e hidratação na sua rotina diária.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.jsdev.timer.activebreak" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play" aria-hidden="true"></i>Baixar grátis</a></div></div></section>
 </main>
-
-<footer>
-  <p>© <span id="year"></span> JSDev – Desenvolvimento de Apps Android e Sites Web</p>
-  <p>
-<a href="privacidade.html">Política de Privacidade</a>
-</p>
-</footer>
-
-<script>    
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-  
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Active Break Timer",
-  "operatingSystem": "ANDROID",
-  "applicationCategory": "HealthApplication",
-  "url": "https://play.google.com/store/apps/details?id=com.jsdev.timer.activebreak",
-  "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "USD"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "JSDev"
-  }
-}
-</script>
-
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-   {
-     "@type": "Question",
-     "name": "Com que frequência devo beber água?",
-     "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Muitos especialistas recomendam manter hidratação regular durante o dia. A quantidade ideal depende da atividade, clima e fatores individuais."
-     }
-   },
-   {
-     "@type": "Question",
-     "name": "Ficar muito tempo sentado faz mal?",
-     "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Sim. Permanecer muitas horas sentado pode afetar a postura, causar cansaço e contribuir para o sedentarismo."
-     }
-   },
-   {
-     "@type": "Question",
-     "name": "Um temporizador pode ajudar a melhorar hábitos?",
-     "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Sim. Lembretes programados podem ajudar você a criar hábitos mais saudáveis, como fazer pausas, beber água e se movimentar."
-     }
-   }
- ]
-}
-</script>
-
-</body>
-</html>
+<footer class="site-footer"><p>© <span id="year"></span> JSDev – Desenvolvimento de Apps Android e Sites</p><div class="footer-links"><a href="privacidade.html">Política de Privacidade</a></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
