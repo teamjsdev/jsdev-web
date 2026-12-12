@@ -663,6 +663,38 @@
       *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
     }
 
+  
+    /* CONVERSION REFRESH */
+    .intro-hero { text-align:left; }
+    .intro-hero .hero-content { max-width:900px; margin:0 auto; }
+    .intro-hero h1 { margin-left:0; margin-right:0; }
+    .intro-hero p { margin-left:0; margin-right:0; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .hero-actions a { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none; transition:transform .2s ease, background .2s ease; }
+    .hero-actions a:hover { transform:translateY(-2px); }
+    .hero-actions .primary-cta { background:#fff; color:#1e3c72; box-shadow:0 5px 16px rgba(0,0,0,.16); }
+    .hero-actions .secondary-cta { border:1px solid rgba(255,255,255,.8); color:#fff; background:rgba(255,255,255,.08); }
+    .featured-apps a { position:relative; min-height:58px; padding:8px 10px; border:1px solid transparent; border-radius:12px; transition:background .2s ease,border-color .2s ease,transform .2s ease; }
+    .featured-apps a:hover { background:#f2f6fc; border-color:#dbe5f3; transform:translateY(-2px); }
+    .featured-apps a span { font-weight:700; }
+    .featured-apps a::after { content:"Ver detalles →"; margin-left:auto; color:#2a5298; font-size:.78rem; font-weight:700; white-space:nowrap; }
+    .conversion-intro { max-width:760px; margin:-8px auto 26px; text-align:center; color:#526174; font-size:1.04rem; }
+    #herramientas { scroll-margin-top:96px; }
+    .news-ticker { max-width:1120px; margin:38px auto 0; border-radius:12px; white-space:normal; box-shadow:0 5px 18px rgba(30,60,114,.10); }
+    .news-ticker a { display:block; padding:12px 18px; animation:none; text-align:center; white-space:normal; line-height:1.6; }
+    .news-ticker span { margin:0 8px; }
+    @media (max-width:768px) {
+      .intro-hero { text-align:left; }
+      .hero-actions { display:grid; grid-template-columns:1fr; }
+      .hero-actions a { width:100%; }
+      .featured-apps a::after { font-size:.72rem; }
+      .news-ticker { margin:28px 12px 0; }
+      .news-ticker span { display:block; margin:3px 0; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .hero-actions a,.featured-apps a { transition:none; }
+    }
+
   </style>
 
 
@@ -733,19 +765,7 @@
 </nav>
 
 
-<div class="news-ticker">
-    <a href="pages/formulario.html">
 
-        <span>🚀 Nuevas aplicaciones Android en desarrollo.</span>
-
-        <span>📱 Anotate para enterarte antes de cada lanzamiento.</span>
-
-        <span>⭐ Beneficios para quienes acompañan los proyectos desde el primer día.</span>
-
-        <span>👉 Tocá aquí para unirte a la lista de espera general.</span>
-
-    </a>
-</div>
 
 
 
@@ -761,7 +781,11 @@
   de desarrollo web recientes en la sección de proyectos.
     </p>
   </div>
-</section>
+    <div class="hero-actions">
+      <a class="primary-cta" href="#apps" onclick="gtag('event','select_content',{content_type:'homepage_cta',item_id:'explore_android_apps'});">Explorar aplicaciones</a>
+      <a class="secondary-cta" href="#herramientas" onclick="gtag('event','select_content',{content_type:'homepage_cta',item_id:'business_services'});">Conocer servicios</a>
+    </div>
+  </section>
 
 <!-- APPS -->
 <section id="apps">
@@ -785,7 +809,7 @@
       </a>
 
       <a href="pages/bodylog.html">
-        <img src="assets/img/bodylog.png" alt="BodyLog" / loading="lazy" decoding="async">
+        <img src="assets/img/bodylog.png" alt="BodyLog" loading="lazy" decoding="async">
         <span>BodyLog</span>
       </a>
 
@@ -812,7 +836,7 @@
 
       <a href="pages/salud.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/salud.png" alt="Salud y Prevención" / loading="lazy" decoding="async">
+          <img src="assets/img/salud.png" alt="Salud y Prevención" loading="lazy" decoding="async">
           <h3>Salud y Prevención</h3>
           <p>Herramientas móviles para gestión de síntomas, cuidado, prevención y soporte en salud.</p>
         </div>
@@ -820,7 +844,7 @@
 
       <a href="pages/control-de-mosquitos.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/mosquitos.png" alt="Control de mosquitos" / loading="lazy" decoding="async">
+          <img src="assets/img/mosquitos.png" alt="Control de mosquitos" loading="lazy" decoding="async">
           <h3>Control de Mosquitos</h3>
           <p>Aplicaciones para prevenir enfermedades transmitidas por mosquitos mediante recordatorios, información educativa y herramientas de apoyo.</p>
         </div>
@@ -828,7 +852,7 @@
 
       <a href="pages/fitness.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/fitness.png" alt="Fitness y Bienestar" / loading="lazy" decoding="async">
+          <img src="assets/img/fitness.png" alt="Fitness y Bienestar" loading="lazy" decoding="async">
           <h3>Fitness y Bienestar</h3>
           <p>Aplicaciones para registrar entrenamientos, crear rutinas de gimnasio y seguir el progreso físico.</p>
         </div>
@@ -836,7 +860,7 @@
 
       <a href="pages/productividad.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/productividad.png" alt="Productividad y Estudio" / loading="lazy" decoding="async">
+          <img src="assets/img/productividad.png" alt="Productividad y Estudio" loading="lazy" decoding="async">
           <h3>Productividad y Estudio</h3>
           <p>Aplicaciones pensadas para ayudarte a enfocarte, organizar tus ideas y trabajar mejor.</p>
         </div>
@@ -844,7 +868,7 @@
 
       <a href="pages/cocina-y-alimentacion.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/comida.png" alt="Cocina y alimentacón" / loading="lazy" decoding="async">
+          <img src="assets/img/comida.png" alt="Cocina y alimentacón" loading="lazy" decoding="async">
           <h3>Cocina y Alimentacón</h3>
           <p>Apps para organizar alimentos, descubrir recetas y mejorar la experiencia de cocinar.</p>
         </div>
@@ -852,7 +876,7 @@
 
       <a href="pages/social-y-citas.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/social.png" alt="Social y citas" / loading="lazy" decoding="async">
+          <img src="assets/img/social.png" alt="Social y citas" loading="lazy" decoding="async">
           <h3>Social y Citas</h3>
           <p>Aplicaciones para conectar personas, crear vínculos y explorar afinidades sociales.</p>
         </div>
@@ -860,7 +884,7 @@
 
       <a href="pages/finanzas.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/finanzas.png" alt="Finanzas" / loading="lazy" decoding="async">
+          <img src="assets/img/finanzas.png" alt="Finanzas" loading="lazy" decoding="async">
           <h3>Finanzas</h3>
           <p>Herramientas para gestionar tus finanzas, comparar opciones, calcular costos y tomar decisiones económicas.</p>
         </div>
@@ -868,7 +892,7 @@
 
       <a href="pages/herramientas.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/herramientas.png" alt="Herramientas y utilidades" / loading="lazy" decoding="async">
+          <img src="assets/img/herramientas.png" alt="Herramientas y utilidades" loading="lazy" decoding="async">
           <h3>Herramientas y Utilidades</h3>
           <p>Apps prácticas para medición, diagnóstico, organización y uso cotidiano del dispositivo.</p>
         </div>
@@ -876,7 +900,7 @@
 
       <a href="pages/juegos.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/juegos.png" alt="Juegos" / loading="lazy" decoding="async">
+          <img src="assets/img/juegos.png" alt="Juegos" loading="lazy" decoding="async">
           <h3>Juegos</h3>
           <p>Juegos y experiencias interactivas para divertirse, competir y descubrir nuevos desafíos.</p>
         </div>
@@ -884,7 +908,7 @@
 
       <a href="pages/mascotas.html" style="text-decoration: none; color: inherit;">
         <div class="card">
-          <img src="assets/img/mascotas.png" alt="Mascotas" / loading="lazy" decoding="async">
+          <img src="assets/img/mascotas.png" alt="Mascotas" loading="lazy" decoding="async">
           <h3>Mascotas</h3>
           <p>Aplicaciones para el cuidado, la salud, la organización y el bienestar de tus mascotas.</p>
         </div>
@@ -896,8 +920,23 @@
 
 </section>
 
+<div class="news-ticker">
+    <a href="pages/formulario.html">
+
+        <span>🚀 Nuevas aplicaciones Android en desarrollo.</span>
+
+        <span>📱 Anotate para enterarte antes de cada lanzamiento.</span>
+
+        <span>⭐ Beneficios para quienes acompañan los proyectos desde el primer día.</span>
+
+        <span>👉 Tocá aquí para unirte a la lista de espera general.</span>
+
+    </a>
+</div>
+
 <section id="herramientas">
   <h2>Herramientas para hacer crecer tu negocio</h2>
+  <p class="conversion-intro">¿Tenés un negocio o proyecto y necesitás una solución digital? Conocé las herramientas y desarrollos disponibles.</p>
 
   <div class="business-tools">
 
