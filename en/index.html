@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>JSDev | Android App Development and Multimedia Production</title>
+  <title>JSDev | Android Apps for Health, Fitness and Productivity</title>
   <link rel="canonical" href="https://jsdevmobile.com/en/" />
 
   <!-- SEO -->
-  <meta name="description" content="JSDev develops Android applications, productivity tools, health apps and digital solutions with a professional and human approach.">
+  <meta name="description" content="Explore JSDev Android apps for health, fitness, productivity and everyday wellbeing. Discover practical mobile apps and digital solutions built to solve real needs.">
   <meta name="keywords" content="Android app development, Android developer Argentina, health apps, productivity apps, mobile development">
   <meta name="author" content="Joaquin Sanchez">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -600,8 +600,76 @@
 
 }
 
+  
+    /* HOME REFRESH: apps first, clear hierarchy and responsive cards */
+    html { scroll-behavior: smooth; }
+    body { overflow-x: hidden; }
+    .topbar { position: relative; }
+    .intro-hero {
+      max-width: 1120px;
+      margin: 34px auto 46px;
+      padding: clamp(34px, 6vw, 68px) clamp(22px, 5vw, 64px);
+      border-radius: 22px;
+      background: radial-gradient(circle at 85% 15%, rgba(255,255,255,.16), transparent 32%), linear-gradient(135deg,#17345f,#2a5298);
+      color: #fff;
+      text-align: left;
+      box-shadow: 0 18px 45px rgba(30,60,114,.16);
+    }
+    .intro-hero h1 { max-width: 850px; margin: 0 auto 18px; font-size: clamp(2rem,4.4vw,3.25rem); line-height: 1.12; letter-spacing: -.035em; }
+    .intro-hero p { max-width: 850px; margin: 12px auto 0; font-size: clamp(1rem,1.5vw,1.12rem); line-height: 1.75; color: rgba(255,255,255,.92); }
+    #apps { max-width: 1180px; margin-top: 42px; }
+    #apps > h2 { font-size: clamp(1.8rem,3vw,2.35rem); margin-bottom: 12px; }
+    #apps::before { content: ""; display:block; width:54px; height:4px; margin:0 auto 16px; border-radius:99px; background:#2a5298; }
+    .apps-layout { grid-template-columns: minmax(210px,245px) minmax(0,1fr); gap:28px; }
+    .featured-apps { border:1px solid #e8edf5; border-radius:18px; box-shadow:0 10px 28px rgba(25,48,82,.07); }
+    .featured-apps a { padding:7px 8px; border-radius:10px; }
+    .featured-apps a:hover { background:#f2f6fc; }
+    .ideas { grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:18px; }
+    .ideas > a { display:flex; }
+    .ideas .card { width:100%; height:100%; min-height:230px; border:1px solid #e8edf5; border-radius:18px; box-shadow:0 8px 24px rgba(25,48,82,.06); padding:24px 20px; }
+    .ideas .card img { width:88px; height:88px; }
+    .ideas .card h3 { line-height:1.25; }
+    .ideas > a:hover .card { transform:translateY(-5px); box-shadow:0 14px 30px rgba(25,48,82,.11); }
+    #herramientas { max-width:1120px; padding:34px 24px; border-radius:22px; background:#eaf0f8; }
+    #herramientas h2 { margin-bottom:24px; }
+    .business-tools { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:18px; }
+    .business-tools .card-bg { min-height:220px; border-radius:18px; }
+    #sobre .team { margin-top:0; }
+    section { scroll-margin-top:84px; }
+    .main-nav a, .dropdown span { padding:7px 3px; }
+    a:focus-visible, button:focus-visible { outline:3px solid #f5b942; outline-offset:3px; }
+    @media (max-width:768px) {
+      .intro-hero { margin:22px 14px 34px; padding:34px 22px; border-radius:18px; }
+      .intro-hero h1 { font-size:2rem; }
+      #apps { margin-top:28px; }
+      .apps-layout { grid-template-columns:1fr; }
+      .featured-apps { max-width:none; width:100%; }
+      .ideas { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+      .ideas .card { min-height:210px; padding:18px 12px; }
+      .ideas .card img { width:70px; height:70px; }
+      .ideas .card h3 { font-size:1.05rem; }
+      .ideas .card p { font-size:.88rem; }
+      #herramientas { margin:42px 12px; padding:28px 16px; }
+      .main-nav { gap:12px; }
+    }
+    @media (max-width:420px) {
+      .ideas { grid-template-columns:1fr; }
+      .ideas .card { min-height:0; }
+      .brand p { font-size:.72rem; }
+      .lang-switch { gap:7px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior:auto; }
+      *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+    }
+
   </style>
 
+
+  <link rel="alternate" hreflang="es" href="https://jsdevmobile.com/" />
+  <link rel="alternate" hreflang="en" href="https://jsdevmobile.com/en/" />
+  <link rel="alternate" hreflang="pt" href="https://jsdevmobile.com/pt/" />
+  <link rel="alternate" hreflang="x-default" href="https://jsdevmobile.com/" />
 </head>
 
 <body>
@@ -612,7 +680,7 @@
 <i class="fas fa-bars"></i>
 </button>
 
-<img src="../assets/img/web2.png" alt="JSDev logo" class="logo">
+<img src="../assets/img/web2.png" alt="JSDev logo" class="logo" loading="lazy" decoding="async">
 
 <div class="brand">
 <span class="brand-title">JSDev</span>
@@ -678,7 +746,158 @@
     </a>
 </div>
 
-<!-- HERRAMIENTAS -->
+
+
+<!-- INICIO SOBRE JSDev -->
+
+<section id="inicio" class="hero intro-hero">
+<div class="hero-content">
+
+<h1>Android apps for health, fitness, productivity and everyday life</h1>
+
+<p>I develop Android apps and digital tools focused on productivity, health and wellbeing. I combine my professional experience as a pharmacist and developer to create practical solutions that address real needs.</p>
+
+<p>
+  I help professionals, entrepreneurs, and healthcare centers develop efficient digital tools
+  adapted to their needs. Explore my Android apps and recent web development projects
+  in the projects section.
+</p>
+
+</div>
+</section>
+
+<!-- APPS -->
+<section id="apps">
+  <h2>Android Apps</h2>
+
+  <div class="apps-layout">
+
+    <!-- APPS DESTACADAS -->
+    <div class="featured-apps">
+
+      <h3>Featured Apps</h3>
+
+      <a href="pages/medvision.html">
+        <img src="https://play-lh.googleusercontent.com/uhUEYXOdapvHhumWXlCP0AEa5W72fnjFRYxJxY2j7H1XHenf1vZvNP7DPUuWR7PODtvHM6oh9GK0LP4wBuswYw=w240-h480-rw" alt="App MedVision" loading="lazy" decoding="async">
+        <span>MedVision</span>
+      </a>
+
+      <a href="pages/gymload-android-app-en.html">
+        <img src="https://play-lh.googleusercontent.com/cLz57paREaEp90HBrzE3YHujZkBESe7hdgStAsFBMoNeRmOyaR0_YZ_X_F4cVnxQdUViFcNvQzi_IJDCL5C8gA=w240-h480-rw" alt="GymLoad" loading="lazy" decoding="async">
+        <span>GymLoad</span>
+      </a>
+
+      <a href="pages/bodylog.html">
+        <img src="../assets/img/bodylog-en.png" alt="BodyLog" / loading="lazy" decoding="async">
+        <span>BodyLog</span>
+      </a>
+
+      <a href="pages/timer-active-break-android-app.html">
+        <img src="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w240-h480-rw" alt="Toilet Timer" loading="lazy" decoding="async">
+        <span>Active Break</span>
+      </a>
+
+      <a href="pages/toilet-timer.html">
+        <img src="https://play-lh.googleusercontent.com/Ss_pk1aXWFrQ2A_x3jE6OfW-5yXgGtLtl-mnBLmlOEWrqc0Q45jr8ED0vih8tptJJdMS21qKC4WOS8X5AlA7Qg=w480-h960-rw" alt="Toilet Timer" loading="lazy" decoding="async">
+        <span>Toilet Timer</span>
+      </a>
+
+      <a href="pages/notaker-en.html">
+        <img src="https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w240-h480-rw" alt="App Notaker para notas" loading="lazy" decoding="async">
+        <span>Notaker</span>
+      </a>
+
+    </div>
+
+
+    <!-- CATEGORÍAS ACTUALES -->
+    <div class="ideas">
+
+      <a href="pages/health.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/salud.png" alt="Health and wellness" / loading="lazy" decoding="async">
+          <h3>Health & Prevention</h3>
+          <p>Mobile tools for symptom tracking, health care, prevention and support.</p>
+        </div>
+      </a>
+
+      <a href="pages/mosquito-borne-disease-apps.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/mosquitos.png" alt="Mosquito control" / loading="lazy" decoding="async">
+          <h3>Mosquito control</h3>
+          <p>Apps to help prevent mosquito-borne diseases through reminders, educational information, and practical support tools.</p>
+        </div>
+      </a>
+
+      <a href="pages/fitness-en.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/fitness.png" alt="Fitness and training" / loading="lazy" decoding="async">
+          <h3>Fitness & Wellness</h3>
+          <p>Apps for tracking workouts, creating gym routines, and monitoring physical progress.</p>
+        </div>
+      </a>
+
+      <a href="pages/productivity.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/productividad.png" alt="Productivity & Study" / loading="lazy" decoding="async">
+          <h3>Productivity & Study</h3>
+          <p>Apps designed to help you stay focused, organize your ideas, and work more efficiently.</p>
+        </div>
+      </a>
+
+      <a href="pages/cooking-and-food-apps.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/comida.png" alt="Cooking and food" / loading="lazy" decoding="async">
+          <h3>Cooking and food</h3>
+          <p>Apps to organize food, discover recipes, and improve the cooking experience.</p>
+        </div>
+      </a>
+
+      <a href="pages/social-friendship-dating-apps.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/social.png" alt="Social & Dating" / loading="lazy" decoding="async">
+          <h3>Social & Dating</h3>
+          <p>Apps to connect people, build relationships, and explore shared social interests.</p>
+        </div>
+      </a>
+
+      <a href="pages/finance-and-economy-apps.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/finanzas.png" alt="Finance" / loading="lazy" decoding="async">
+          <h3>Finance</h3>
+          <p>Tools to manage your finances, compare options, calculate costs, and make informed financial decisions.</p>
+        </div>
+      </a>
+
+      <a href="pages/utility-apps.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/herramientas.png" alt="Utilities and tools" / loading="lazy" decoding="async">
+          <h3>Utilities and tools</h3>
+          <p>Practical apps for measurement, diagnostics, organization, and everyday use of your device.</p>
+        </div>
+      </a>
+
+      <a href="pages/android-games.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/juegos.png" alt="Games" / loading="lazy" decoding="async">
+          <h3>Games</h3>
+          <p>Games and interactive experiences designed for fun, competition, and discovering new challenges.</p>
+        </div>
+      </a>
+
+      <a href="pages/mascotas.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="../assets/img/mascotas.png" alt="Pets" / loading="lazy" decoding="async">
+          <h3>Pets</h3>
+          <p>Apps for the care, health, organization, and well-being of your pets.</p>
+        </div>
+      </a>
+    
+    </div> <!-- cierre ideas -->
+
+  </div> <!-- cierre apps-layout -->
+
+</section>
 
 <section id="herramientas">
   <h2>Tools to Grow Your Business</h2>
@@ -711,166 +930,12 @@
   </div>
 </section>
 
-<!-- INICIO SOBRE JSDev -->
-
-<section id="inicio" class="card">
-<div class="hero-content">
-
-<h1>Android Apps and Custom Digital Solutions</h1>
-
-<p>
-  I develop Android applications and digital tools focused on productivity,
-  health, and wellness. I combine my professional experience as a pharmacist and developer
-  to create solutions that not only work, but also solve real problems in a simple way.
-</p>
-
-<p>
-  I help professionals, entrepreneurs, and healthcare centers develop efficient digital tools
-  adapted to their needs. Explore my Android apps and recent web development projects
-  in the projects section.
-</p>
-
-</div>
-</section>
-
-<!-- APPS -->
-<section id="apps">
-  <h2>Android Apps</h2>
-
-  <div class="apps-layout">
-
-    <!-- APPS DESTACADAS -->
-    <div class="featured-apps">
-
-      <h3>Featured Apps</h3>
-
-      <a href="pages/medvision.html">
-        <img src="https://play-lh.googleusercontent.com/uhUEYXOdapvHhumWXlCP0AEa5W72fnjFRYxJxY2j7H1XHenf1vZvNP7DPUuWR7PODtvHM6oh9GK0LP4wBuswYw=w240-h480-rw" alt="App MedVision">
-        <span>MedVision</span>
-      </a>
-
-      <a href="pages/gymload-android-app-en.html">
-        <img src="https://play-lh.googleusercontent.com/cLz57paREaEp90HBrzE3YHujZkBESe7hdgStAsFBMoNeRmOyaR0_YZ_X_F4cVnxQdUViFcNvQzi_IJDCL5C8gA=w240-h480-rw" alt="GymLoad">
-        <span>GymLoad</span>
-      </a>
-
-      <a href="pages/bodylog.html">
-        <img src="../assets/img/bodylog-en.png" alt="BodyLog" />
-        <span>BodyLog</span>
-      </a>
-
-      <a href="pages/timer-active-break-android-app.html">
-        <img src="https://play-lh.googleusercontent.com/ZANnY6SSCtj5Rub7uNxkqx320Eh2krGaSE3AKwZWOLu0Ymd9JB9p9UUebrdB0HedtFpxL3Yj4yMIQoeNknrzcjo=w240-h480-rw" alt="Toilet Timer">
-        <span>Active Break</span>
-      </a>
-
-      <a href="pages/toilet-timer.html">
-        <img src="https://play-lh.googleusercontent.com/Ss_pk1aXWFrQ2A_x3jE6OfW-5yXgGtLtl-mnBLmlOEWrqc0Q45jr8ED0vih8tptJJdMS21qKC4WOS8X5AlA7Qg=w480-h960-rw" alt="Toilet Timer">
-        <span>Toilet Timer</span>
-      </a>
-
-      <a href="pages/notaker-en.html">
-        <img src="https://play-lh.googleusercontent.com/XNqH4ZgkUvytJMXkWwJudfG6dM-OfwsIPq6hN7wrg5Y_QOj2LO4v5vf63VWQlD2scMk=w240-h480-rw" alt="App Notaker para notas">
-        <span>Notaker</span>
-      </a>
-
-    </div>
-
-
-    <!-- CATEGORÍAS ACTUALES -->
-    <div class="ideas">
-
-      <a href="pages/health.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/salud.png" alt="Health and wellness" />
-          <h3>Health & Prevention</h3>
-          <p>Mobile tools for symptom tracking, health care, prevention and support.</p>
-        </div>
-      </a>
-
-      <a href="pages/mosquito-borne-disease-apps.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/mosquitos.png" alt="Mosquito control" />
-          <h3>Mosquito control</h3>
-          <p>Apps to help prevent mosquito-borne diseases through reminders, educational information, and practical support tools.</p>
-        </div>
-      </a>
-
-      <a href="pages/fitness-en.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/fitness.png" alt="Fitness and training" />
-          <h3>Fitness & Wellness</h3>
-          <p>Apps for tracking workouts, creating gym routines, and monitoring physical progress.</p>
-        </div>
-      </a>
-
-      <a href="pages/productivity.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/productividad.png" alt="Productivity & Study" />
-          <h3>Productivity & Study</h3>
-          <p>Apps designed to help you stay focused, organize your ideas, and work more efficiently.</p>
-        </div>
-      </a>
-
-      <a href="pages/cooking-and-food-apps.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/comida.png" alt="Cooking and food" />
-          <h3>Cooking and food</h3>
-          <p>Apps to organize food, discover recipes, and improve the cooking experience.</p>
-        </div>
-      </a>
-
-      <a href="pages/social-friendship-dating-apps.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/social.png" alt="Social & Dating" />
-          <h3>Social & Dating</h3>
-          <p>Apps to connect people, build relationships, and explore shared social interests.</p>
-        </div>
-      </a>
-
-      <a href="pages/finance-and-economy-apps.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/finanzas.png" alt="Finance" />
-          <h3>Finance</h3>
-          <p>Tools to manage your finances, compare options, calculate costs, and make informed financial decisions.</p>
-        </div>
-      </a>
-
-      <a href="pages/utility-apps.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/herramientas.png" alt="Utilities and tools" />
-          <h3>Utilities and tools</h3>
-          <p>Practical apps for measurement, diagnostics, organization, and everyday use of your device.</p>
-        </div>
-      </a>
-
-      <a href="pages/android-games.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/juegos.png" alt="Games" />
-          <h3>Games</h3>
-          <p>Games and interactive experiences designed for fun, competition, and discovering new challenges.</p>
-        </div>
-      </a>
-
-      <a href="pages/mascotas.html" style="text-decoration: none; color: inherit;">
-        <div class="card">
-          <img src="../assets/img/mascotas.png" alt="Pets" />
-          <h3>Pets</h3>
-          <p>Apps for the care, health, organization, and well-being of your pets.</p>
-        </div>
-      </a>
-    
-    </div> <!-- cierre ideas -->
-
-  </div> <!-- cierre apps-layout -->
-
-</section>
 
 <!-- SOBRE MI-->
 <section id="sobre">
   <section class="container team">
     <h2>About Me</h2>
-    <img src="../assets/img/imagen1.png" alt="Joaquín Sánchez">
+    <img src="../assets/img/imagen1.png" alt="Joaquín Sánchez" loading="lazy" decoding="async">
     <p>Joaquin Sanchez, pharmacist and developer. I’m passionate about combining technical knowledge with a human-centered approach to create tools with a real impact.</p>
   </section>
 </section>
