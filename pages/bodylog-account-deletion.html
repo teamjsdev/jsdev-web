@@ -6,20 +6,24 @@
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#17345f">
   <title>Contacto y eliminación de cuenta | BodyLog — JSDev</title>
-  <meta name="description" content="Contactá al equipo de JSDev para solicitar ayuda o la eliminación de tu cuenta y datos asociados a BodyLog.">
+  <meta name="description" content="Cómo contactar a JSDev y solicitar la eliminación de tu cuenta de BodyLog y los datos asociados.">
   <style>
-    :root { color-scheme: light; --navy:#17345f; --blue:#2a5298; --ink:#172033; --muted:#5d6b80; --line:#e3e9f2; }
+    :root { color-scheme:light; --navy:#17345f; --blue:#2a5298; --ink:#172033; --muted:#5d6b80; --line:#e3e9f2; }
     * { box-sizing:border-box; }
     body { margin:0; min-height:100vh; padding:32px 18px; display:grid; place-items:center; background:#f3f6fb; color:var(--ink); font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
     main { width:min(100%,680px); background:#fff; border:1px solid var(--line); border-radius:22px; padding:clamp(24px,5vw,44px); box-shadow:0 16px 45px rgba(23,52,95,.09); }
+    .topline { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
     .brand { color:var(--blue); font-size:.9rem; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
-    h1 { margin:12px 0 12px; color:var(--navy); font-size:clamp(1.8rem,5vw,2.5rem); line-height:1.15; }
+    .language { display:flex; gap:6px; padding:4px; border:1px solid var(--line); border-radius:999px; background:#f8faff; }
+    .language button { border:0; border-radius:999px; padding:7px 13px; color:var(--navy); background:transparent; font:inherit; font-size:.88rem; font-weight:700; cursor:pointer; }
+    .language button[aria-pressed="true"] { color:#fff; background:var(--blue); }
+    button:focus-visible, a:focus-visible { outline:3px solid #e7a928; outline-offset:3px; }
+    h1 { margin:16px 0 12px; color:var(--navy); font-size:clamp(1.8rem,5vw,2.5rem); line-height:1.15; }
     p { margin:12px 0; }
     .muted { color:var(--muted); }
     .contact { margin:24px 0; padding:20px; border:1px solid var(--line); border-radius:15px; background:#f8faff; }
     .email { display:block; margin:8px 0 14px; color:var(--navy); font-size:1.15rem; font-weight:750; overflow-wrap:anywhere; }
     .button { display:inline-flex; justify-content:center; align-items:center; min-height:48px; padding:11px 18px; border-radius:10px; background:var(--blue); color:#fff; font-weight:700; text-decoration:none; }
-    .button:focus-visible, a:focus-visible { outline:3px solid #e7a928; outline-offset:3px; }
     h2 { margin:28px 0 8px; color:var(--navy); font-size:1.2rem; }
     ol { padding-left:22px; }
     li { margin:7px 0; }
@@ -29,41 +33,89 @@
 </head>
 <body>
   <main>
-    <div class="brand">JSDev · Soporte oficial</div>
-    <h1>Contacto y eliminación de cuenta de BodyLog</h1>
-    <p>Esta página corresponde a <strong>BodyLog</strong>, una aplicación desarrollada y publicada por <strong>JSDev</strong>.</p>
-    <p>Si querés solicitar la eliminación de tu cuenta de BodyLog y de los datos personales asociados, podés comunicarte directamente con nuestro equipo por correo electrónico.</p>
+    <div class="topline">
+      <div class="brand">JSDev · Soporte oficial</div>
+      <nav class="language" aria-label="Language selection">
+        <button type="button" data-language="es" aria-pressed="true">ES</button>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </nav>
+    </div>
 
-    <section class="contact" aria-label="Correo de contacto">
-      <strong>Correo de contacto</strong>
-      <a class="email" href="mailto:teamjsdev@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20BodyLog">teamjsdev@gmail.com</a>
-      <a class="button" href="mailto:teamjsdev@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20BodyLog">Enviar solicitud por correo</a>
-      <p class="muted">Si el botón no abre tu aplicación de correo, copiá la dirección y escribinos desde cualquier servicio de email.</p>
+    <section id="content-es" lang="es">
+      <h1>Contacto y eliminación de cuenta de BodyLog</h1>
+      <p>Esta página corresponde a <strong>BodyLog</strong>, una aplicación desarrollada y publicada por <strong>JSDev</strong>.</p>
+      <p>Si querés solicitar la eliminación de tu cuenta de BodyLog y de los datos personales asociados, podés comunicarte directamente con nuestro equipo por correo electrónico.</p>
+      <section class="contact" aria-label="Correo de contacto">
+        <strong>Correo de contacto</strong>
+        <a class="email" href="mailto:teamjsdev@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20BodyLog">teamjsdev@gmail.com</a>
+        <a class="button" href="mailto:teamjsdev@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20BodyLog">Enviar solicitud por correo</a>
+        <p class="muted">Si el botón no abre tu aplicación de correo, copiá la dirección y escribinos desde cualquier servicio de email.</p>
+      </section>
+      <h2>Eliminar la cuenta desde la aplicación</h2>
+      <p>También podés iniciar la eliminación directamente desde BodyLog, sin enviar un correo electrónico. Ingresá a la sección de ajustes de la aplicación, seleccioná <strong>“Eliminar cuenta”</strong> y seguí las instrucciones que aparecen en pantalla para confirmar la solicitud.</p>
+      <p>Si no podés acceder a la aplicación o necesitás asistencia, podés solicitar la eliminación por correo electrónico siguiendo estos pasos:</p>
+      <h2>Solicitud de eliminación por correo</h2>
+      <ol>
+        <li>Escribí a <strong>teamjsdev@gmail.com</strong> con el asunto <strong>“Solicitud de eliminación de cuenta - BodyLog”</strong>.</li>
+        <li>Indicá la dirección de correo asociada a tu cuenta de BodyLog. No incluyas contraseñas ni códigos de verificación.</li>
+        <li>Podremos solicitar información razonable para verificar que sos el titular de la cuenta.</li>
+        <li>Una vez verificada la solicitud, eliminaremos la cuenta y los datos personales asociados en un plazo máximo de <strong>30 días corridos</strong>.</li>
+      </ol>
+      <h2>Datos incluidos en la eliminación</h2>
+      <p>La eliminación comprende los datos de la cuenta y del perfil, los registros de peso y objetivos, los registros de comidas y nutrición, y otros datos personales asociados a tu uso de BodyLog. BodyLog no almacena las fotografías de alimentos enviadas para su análisis; estas se procesan para realizar el análisis solicitado.</p>
+      <h2>Datos que podrían conservarse</h2>
+      <p>Determinados registros de compras, pagos o transacciones podrían conservarse cuando sea necesario para cumplir obligaciones legales, contables o fiscales, resolver disputas o prevenir fraude. Estos datos se limitarán a la finalidad correspondiente y se conservarán únicamente durante el período legal o necesario aplicable.</p>
+      <p class="muted">La eliminación de la cuenta de BodyLog no implica necesariamente la anulación de compras o reembolsos de Google Play; esas gestiones se realizan conforme a las políticas de Google Play.</p>
     </section>
 
-    <h2>Eliminar la cuenta desde la aplicación</h2>
-    <p>También podés iniciar la eliminación directamente desde BodyLog, sin enviar un correo electrónico. Ingresá a la sección de ajustes de la aplicación, seleccioná <strong>“Eliminar cuenta”</strong> y seguí las instrucciones que aparecen en pantalla para confirmar la solicitud.</p>
-    <p>Si no podés acceder a la aplicación o necesitás asistencia, podés solicitar la eliminación por correo electrónico siguiendo estos pasos:</p>
-
-    <h2>Solicitud de eliminación por correo</h2>
-    <ol>
-      <li>Escribí a <strong>teamjsdev@gmail.com</strong> con el asunto <strong>“Solicitud de eliminación de cuenta - BodyLog”</strong>.</li>
-      <li>Indicá la dirección de correo asociada a tu cuenta de BodyLog. No incluyas contraseñas ni códigos de verificación.</li>
-      <li>Podremos solicitar información razonable para verificar que sos el titular de la cuenta.</li>
-      <li>Una vez verificada la solicitud, eliminaremos la cuenta y los datos personales asociados en un plazo máximo de <strong>30 días corridos</strong>.</li>
-    </ol>
-
-    <h2>Datos incluidos en la eliminación</h2>
-    <p>La eliminación comprende los datos de la cuenta y del perfil, los registros de peso y objetivos, los registros de comidas y nutrición, y otros datos personales asociados a tu uso de BodyLog. BodyLog no almacena las fotografías de alimentos enviadas para su análisis; estas se procesan para realizar el análisis solicitado.</p>
-
-    <h2>Datos que podrían conservarse</h2>
-    <p>Determinados registros de compras, pagos o transacciones podrían conservarse cuando sea necesario para cumplir obligaciones legales, contables o fiscales, resolver disputas o prevenir fraude. Estos datos se limitarán a la finalidad correspondiente y se conservarán únicamente durante el período legal o necesario aplicable.</p>
-    <p class="muted">La eliminación de la cuenta de BodyLog no implica necesariamente la anulación de compras o reembolsos de Google Play; esas gestiones se realizan conforme a las políticas de Google Play.</p>
+    <section id="content-en" lang="en" hidden>
+      <h1>BodyLog account deletion and contact</h1>
+      <p>This page is for <strong>BodyLog</strong>, an application developed and published by <strong>JSDev</strong>.</p>
+      <p>If you want to request deletion of your BodyLog account and the associated personal data, you can contact our team directly by email.</p>
+      <section class="contact" aria-label="Contact email">
+        <strong>Contact email</strong>
+        <a class="email" href="mailto:teamjsdev@gmail.com?subject=BodyLog%20account%20deletion%20request">teamjsdev@gmail.com</a>
+        <a class="button" href="mailto:teamjsdev@gmail.com?subject=BodyLog%20account%20deletion%20request">Send deletion request by email</a>
+        <p class="muted">If the button does not open your email application, copy the address and contact us using any email service.</p>
+      </section>
+      <h2>Delete your account in the app</h2>
+      <p>You can also start the deletion process directly in BodyLog without sending an email. Open the app's settings, select <strong>“Delete account”</strong>, and follow the on-screen instructions to confirm your request.</p>
+      <p>If you cannot access the app or need assistance, you can request deletion by email by following these steps:</p>
+      <h2>Request deletion by email</h2>
+      <ol>
+        <li>Email <strong>teamjsdev@gmail.com</strong> with the subject <strong>“BodyLog account deletion request”</strong>.</li>
+        <li>Include the email address associated with your BodyLog account. Do not include passwords or verification codes.</li>
+        <li>We may ask for reasonable information to verify that you own the account.</li>
+        <li>After your request has been verified, we will delete your account and associated personal data within a maximum of <strong>30 calendar days</strong>.</li>
+      </ol>
+      <h2>Data covered by deletion</h2>
+      <p>Deletion includes account and profile information, weight and goal records, meal and nutrition records, and other personal data associated with your use of BodyLog. BodyLog does not store food photos submitted for analysis; those photos are processed to provide the requested analysis.</p>
+      <h2>Data that may be retained</h2>
+      <p>Certain purchase, payment, or transaction records may be retained when necessary to meet legal, accounting, or tax obligations, resolve disputes, or prevent fraud. Such data will be limited to the relevant purpose and kept only for the applicable legally required or necessary period.</p>
+      <p class="muted">Deleting your BodyLog account does not necessarily cancel purchases or provide Google Play refunds. Those matters are handled in accordance with Google Play policies.</p>
+    </section>
 
     <footer>
-      <p><strong>JSDev</strong> · Soporte de BodyLog</p>
+      <p><strong>JSDev</strong> · BodyLog Support</p>
       <p><a href="https://jsdevmobile.com/">jsdevmobile.com</a> · <a href="mailto:teamjsdev@gmail.com">teamjsdev@gmail.com</a></p>
     </footer>
   </main>
+  <script>
+    (() => {
+      const buttons = document.querySelectorAll("[data-language]");
+      const spanish = document.getElementById("content-es");
+      const english = document.getElementById("content-en");
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const language = button.dataset.language;
+          const showEnglish = language === "en";
+          spanish.hidden = showEnglish;
+          english.hidden = !showEnglish;
+          document.documentElement.lang = language;
+          buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
