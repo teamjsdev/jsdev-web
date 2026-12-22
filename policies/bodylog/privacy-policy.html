@@ -34,7 +34,7 @@ footer a{color:#a9c9ff}
 <body>
 <header><h1>Privacy Policy</h1><p>BodyLog · JSDev</p></header>
 <main>
-<p class="meta"><strong>Last updated: June 06, 2026</strong></p>
+<p class="meta"><strong>Last updated: December 21, 2026</strong></p>
 
 <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
 <p>We use Your Personal Data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the <a href="https://www.termsfeed.com/privacy-policy-generator/" target="_blank" rel="noopener noreferrer">Privacy Policy Generator</a>.</p>
@@ -47,7 +47,7 @@ footer a{color:#a9c9ff}
 <ul>
 <li><strong>Affiliate</strong> means an entity that controls, is controlled by, or is under common control with a party, where "control" means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.</li>
 <li><strong>Application</strong> refers to BodyLog, the software program provided by the Company.</li>
-<li><strong>Company</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to BodyLog.</li>
+<li><strong>Company</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to JSDev, the developer and operator of BodyLog.</li>
 <li><strong>Country</strong> refers to: Argentina.</li>
 <li><strong>Device</strong> means any device that can access the Service such as a computer, a cell phone or a digital tablet.</li>
 <li><strong>Personal Data</strong> (or "Personal Information") is any information that relates to an identified or identifiable individual. We use "Personal Data" and "Personal Information" interchangeably unless a law uses a specific term.</li>
@@ -70,9 +70,18 @@ footer a{color:#a9c9ff}
 <h3>Information You Enter in BodyLog</h3>
 <p>BodyLog allows users to voluntarily enter body measurements, weight records, activity level information, nutritional goals, calorie targets, and other wellness-related information for the purpose of providing tracking and calculations within the Application.</p>
 <h3>Local Data Storage</h3>
-<p>BodyLog is designed to store user-entered information locally on the user's device. Body measurements, weight records, activity level information, nutritional goals, calorie targets, and other wellness-related information are generally processed and stored locally within the Application.</p>
-<p>We do not operate servers intended to store the body measurements, weight records, nutritional information, or other wellness-related information entered by users. Such information is generally stored locally on the user's device.</p>
-<p>Certain technical, analytics, advertising, or diagnostic data may be processed by third-party service providers if such services are used by the Application.</p>
+<p>BodyLog stores the personal tracking information that You enter, such as body measurements, weight records, activity level, nutritional goals, calorie targets, and related wellness history, locally on Your Device. This information is not routinely uploaded to BodyLog's servers and is not included in AI food-analysis requests.</p>
+<p>Some information is processed by our online services when You use account-based or connected features. This includes account identifiers, email address and email-verification status, authentication and app-integrity signals, AI analysis requests, usage and quota counters, purchased-credit balances, subscription entitlement status, and purchase-verification metadata.</p>
+<p>Local tracking records remain under Your control on Your Device. Uninstalling the Application, clearing its data, resetting or replacing Your Device, or deleting Your account may permanently remove those local records. Account recovery does not restore local weight, measurement, or food-log history.</p>
+
+
+
+<h3>Account, Authentication, and App Security Data</h3>
+<p>When You create or use a BodyLog account, Firebase Authentication (a Google service) processes account information such as Your email address, Firebase user identifier, authentication provider, and email-verification status. Passwords are handled by Firebase Authentication and are not sent to or stored by the BodyLog API. BodyLog supports email/password and Google sign-in.</p>
+<p>BodyLog also uses Firebase App Check with Google Play Integrity to help verify that requests originate from an authentic installation of the Application. This may involve technical app/device integrity signals processed by Google. These checks are security measures and are not a guarantee that all misuse can be prevented.</p>
+<h3>Usage, Credits, Subscriptions, and Purchases</h3>
+<p>To operate the service and enforce usage limits, our backend stores account-linked analysis quota and usage counters, purchased-credit balances, subscription status and expiry information, and records needed to verify Google Play purchases. Google Play processes payments and subscription management. BodyLog receives purchase information needed to verify entitlements, grant credits, process subscription status changes, and prevent duplicate or refunded benefits. Purchase tokens are used for verification; BodyLog retains hashed token references and limited purchase/accounting metadata rather than storing the raw purchase tokens in its Firestore purchase records.</p>
+<p>Google, Firebase, Google Cloud, Google Play, Gemini, and OpenAI may process information as service providers for authentication, app integrity, infrastructure, purchase verification, or AI analysis, as applicable. We do not sell Your personal information.</p>
 
 <h2>Use of Your Personal Data</h2>
 <p>The Company may use Personal Data for the following purposes:</p>
@@ -86,20 +95,20 @@ footer a{color:#a9c9ff}
 
 <p>We may share Your Personal Data in the following situations:</p>
 <ul>
-<li><strong>With Service Providers:</strong> We may share Your Personal Data with Service Providers to monitor and analyze the use of our Service, to contact You. Such Service Providers may include analytics, advertising, crash reporting, infrastructure, customer support, or similar technology providers that assist in operating and improving the Service.</li>
+<li><strong>With Service Providers:</strong> We share only the information needed with providers that help operate BodyLog, including Firebase Authentication and App Check, Google Cloud and Firestore infrastructure, Google Play purchase verification, Google Gemini and OpenAI for AI food analysis, and Google Analytics for website analytics. These providers process information under their own terms and applicable data-processing arrangements.</li>
 <li><strong>For business transfers:</strong> We may share or transfer Your Personal Data in connection with, or during negotiations of, any merger, sale of Company assets, financing, or acquisition of all or a portion of Our business to another company.</li>
-<li><strong>With Affiliates:</strong> We may share Your Personal Data with Our affiliates, in which case we will require those affiliates to honor this Privacy Policy. Affiliates include Our parent company and any other subsidiaries, joint venture partners or other companies that We control or that are under common control with Us.</li>
-<li><strong>With business partners:</strong> We may share Your Personal Data with Our business partners to offer You certain products, services or promotions.</li>
-<li><strong>With other users:</strong> If Our Service offers public areas, when You share Personal Data or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside.</li>
 <li><strong>With Your consent:</strong> We may disclose Your Personal Data for any other purpose with Your consent.</li>
 </ul>
 
 <h2>Retention of Your Personal Data</h2>
 <p>The Company will retain Your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use Your Personal Data to the extent necessary to comply with our legal obligations (for example, if We are required to retain Your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.</p>
 <p>Where possible, We apply shorter retention periods and/or reduce identifiability by deleting, aggregating, or anonymizing data. Unless otherwise stated, the retention periods below are maximum periods ("up to") and We may delete or anonymize data sooner when it is no longer needed for the relevant purpose. We apply different retention periods to different categories of Personal Data based on the purpose of processing and legal obligations:</p>
-<h3>Usage Data</h3>
-<p>Application usage statistics, where collected through analytics or diagnostic services, may be retained for up to 24 months to understand feature adoption and improve the Service.</p>
-<p>Usage Data is retained in accordance with the retention periods described above, and may be retained longer only where necessary for security, fraud prevention, or legal compliance.</p>
+<h3>Application and Website Analytics</h3>
+<p>Website analytics data collected through Google Analytics may be retained for up to 24 months, subject to the analytics configuration and Google's retention controls. BodyLog's backend also keeps operational usage counters for quota enforcement and service security; these are subject to their applicable usage windows and routine cleanup.</p>
+<h3>Account and Service Records</h3>
+<p>Account data is retained while Your account remains active and for as long as needed to provide the Service, maintain security, resolve disputes, and comply with legal obligations. When You delete Your account, the active Firebase Authentication identity and account-linked quota and credit-balance documents, subscription-state documents, usage buckets, reservations, and concurrency records associated with that account are deleted as part of the deletion process.</p>
+<p><strong>Limited records are retained after account deletion.</strong> To prevent duplicate purchase grants, support one-time recovery of eligible benefits, process later Google Play refund or void notifications, and maintain purchase/accounting records, BodyLog retains a minimal recovery record and purchase/credit ledger metadata. These records use SHA-256 hashes of account identifiers and email addresses, hashed purchase-token references, and limited purchase details such as product type, order reference, and entitlement status. Hashing is a security and minimization measure; it does not necessarily make information anonymous. These records do not have the same deletion lifecycle as the active account. They are retained while reasonably necessary for those purposes and for applicable legal or accounting requirements; we review their continued necessity and delete or further de-identify them when they are no longer needed.</p>
+<p>Uploaded food images are processed in memory by the BodyLog backend and are not stored by that API after the request. AI model providers may apply their own retention and handling rules to content submitted to their APIs, as described in their policies and service terms.</p>
 <p>We may retain Personal Data beyond the periods stated above for different reasons:</p>
 <ul>
 <li>Legal obligation: We are required by law to retain specific data (e.g., financial records for tax authorities).</li>
@@ -119,11 +128,13 @@ footer a{color:#a9c9ff}
 <p>Your information, including Personal Data, is processed at the Company's operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to — and maintained on — computers located outside of Your state, province, country or other governmental jurisdiction where the data protection laws may differ from those from Your jurisdiction.</p>
 <p>Where required by applicable law, We will ensure that international transfers of Your Personal Data are subject to appropriate safeguards and supplementary measures where appropriate. The Company will take all steps reasonably necessary to ensure that Your data is treated securely and in accordance with this Privacy Policy and no transfer of Your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of Your data and other personal information.</p>
 
-<h2>Delete Your Personal Data</h2>
-<p>You have the right to delete or request that We assist in deleting the Personal Data that We have collected about You.</p>
-<p>Our Service may give You the ability to delete certain information about You from within the Service.</p>
-<p>You may update, amend, or delete Your information at any time through the data management features available within the Application. You may also contact Us to request access to, correct, or delete any Personal Data that You have provided to Us.</p>
-<p>Please note, however, that We may need to retain certain information when we have a legal obligation or lawful basis to do so.</p>
+<h2>Account Deletion and Data Rights</h2>
+<p>You can initiate deletion of Your BodyLog account from the account section in the Application. Once the backend confirms the deletion, the Application clears its local database and signs You out. If the deletion request cannot be completed, Your local data and authenticated session are retained so You can retry.</p>
+<p>Deleting Your account removes the active account and associated operational data described in this Policy. It does not automatically cancel a Google Play subscription. You must cancel an active subscription separately through <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">Google Play subscription settings</a> to prevent future renewals or charges.</p>
+<p><strong>Purchased-credit and Premium recovery:</strong> if You later create a new BodyLog account using the same verified email address, You may recover the exact remaining purchased-credit balance from the deleted account once. The original package quantity is not granted again. A previously verified Premium entitlement is restored only if the subscription is still active and unexpired; subscription usage already consumed in the current calendar month is preserved. Recovery does not restore local body measurements, weight records, food logs, or other data deleted from Your Device. Recovery is subject to the availability of the retained purchase/recovery records.</p>
+<p>Some limited hashed records and purchase/accounting metadata remain after account deletion for the purposes described in the Retention section, including purchase reconciliation, refund/void handling, fraud prevention, and one-time entitlement recovery. This means account deletion does not erase every record immediately.</p>
+<p>You may also request access to, correction, updating, or deletion of personal information by emailing <a href="mailto:teamjsdev@gmail.com">teamjsdev@gmail.com</a>. We may ask You to verify Your identity before responding. Requests are handled subject to applicable law and any legitimate or legal retention requirements.</p>
+<p>For users in Argentina, these rights include the rights recognized by Law No. 25,326. You may also contact the <a href="https://www.argentina.gob.ar/aaip/datospersonales/derechos" target="_blank" rel="noopener noreferrer">Agency for Access to Public Information (AAIP)</a>, Argentina's data protection authority, for information about data-protection rights and available remedies.</p>
 
 <h2>Disclosure of Your Personal Data</h2>
 <h3><em>Business Transactions</em></h3>
