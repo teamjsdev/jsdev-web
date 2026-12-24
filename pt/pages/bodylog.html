@@ -1,412 +1,56 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>BodyLog – Emagrecer, Contar Calorias e Controlar seu IMC | JSDev</title>
-
-  <!-- SEO -->
-  <meta name="description" content="BodyLog é um aplicativo Android gratuito para emagrecer, contar calorias, calcular IMC, estimar TMB e acompanhar seu déficit calórico e progresso diário de forma simples e privada.">
-  <meta name="author" content="JSDev">
-  <meta name="robots" content="index, follow">
-  <meta name="keywords" content="BodyLog, emagrecer, contar calorias, déficit calórico, controle de peso, acompanhamento de peso, IMC, TMB, GET, nutrição, bem-estar, calorias diárias, perder gordura, Android">
-
-  <link rel="canonical" href="https://jsdevmobile.com/pt/pages/bodylog.html">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="BodyLog - Registro inteligente de calorias e peso">
-  <meta property="og:description" content="Organize suas refeições, controle seu peso, calcule IMC, TMB e visualize seu progresso de forma simples e privada.">
-  <meta property="og:url" content="https://play.google.com/store/apps/details?id=com.jsdev.bodylog.bmiweight">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:title" content="BodyLog - Emagrecer, contar calorias e controlar seu IMC">
-  <meta name="twitter:description" content="Registre refeições, calcule IMC, estime seu gasto energético e acompanhe seu déficit ou superávit calórico de forma simples e privada.">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FVHCZT452"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8FVHCZT452');
-  </script>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Tahoma, sans-serif;
-    }
-
-    body {
-      background-color: #f4f6f8;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    /* TOPBAR */
-    .topbar {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 14px;
-      background: linear-gradient(135deg, #1e3c72, #2a5298);
-      color: white;
-    }
-
-    .logo {
-      width: 42px;
-      height: 42px;
-    }
-
-    .brand-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    /* MAIN NAV */
-    .main-nav {
-      background: white;
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      padding: 12px;
-      flex-wrap: wrap;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 400;
-    }
-
-    .main-nav a {
-      text-decoration: none;
-      color: #2a5298;
-      font-weight: 600;
-    }
-
-    main {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-
-    .card {
-      background-color: white;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    }
-
-    h1 {
-      color: #1e3c72;
-      font-size: clamp(1.6rem, 3vw, 2rem);
-      text-align: center;
-      margin-bottom: 15px;
-    }
-
-    h2, h3 {
-      color: #1e3c72;
-      margin-top: 25px;
-    }
-
-    ul {
-      padding-left: 20px;
-      margin-top: 10px;
-    }
-
-    .app-image {
-      max-width: 260px;
-      display: block;
-      margin: 20px auto;
-      border-radius: 20px;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 14px 22px;
-      background-color: #1e3c72;
-      color: white;
-      text-decoration: none;
-      border-radius: 10px;
-      font-weight: 600;
-    }
-
-    footer {
-      background-color: #1e3c72;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-      margin-top: 60px;
-    }
-
-    footer a {
-      color: #a9c9ff;
-      text-decoration: none;
-    }
-
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BodyLog: Contador de Calorias, Diário Alimentar e Controle de Peso | JSDev</title>
+<meta name="description" content="Registre refeições, analise alimentos com IA, acompanhe calorias, macronutrientes e peso com o BodyLog para Android.">
+<meta name="author" content="JSDev">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://jsdevmobile.com/pt/pages/bodylog.html">
+<link rel="alternate" hreflang="es" href="https://jsdevmobile.com/pages/bodylog.html">
+<link rel="alternate" hreflang="pt-BR" href="https://jsdevmobile.com/pt/pages/bodylog.html">
+<link rel="alternate" hreflang="x-default" href="https://jsdevmobile.com/pt/pages/bodylog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JSDev">
+<meta property="og:title" content="BodyLog: registre suas refeições e acompanhe seu progresso">
+<meta property="og:description" content="Um diário alimentar e controle de peso para organizar refeições, estimar calorias com IA e acompanhar seus objetivos.">
+<meta property="og:url" content="https://jsdevmobile.com/pt/pages/bodylog.html">
+<meta property="og:image" content="https://jsdevmobile.com/assets/img/bodylog.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BodyLog: contador de calorias e controle de peso">
+<meta name="twitter:description" content="Registre refeições, analise alimentos com IA e acompanhe calorias, macros e evolução do peso.">
+<meta name="twitter:image" content="https://jsdevmobile.com/assets/img/bodylog.png">
+<meta name="theme-color" content="#102b55">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preload" as="image" href="../../assets/img/bodylog.png" fetchpriority="high">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8FVHCZT452"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8FVHCZT452');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BodyLog","applicationCategory":"HealthApplication","operatingSystem":"Android","description":"Diário alimentar e controle de peso com registro de calorias, macronutrientes e análise de alimentos com inteligência artificial.","url":"https://jsdevmobile.com/pt/pages/bodylog.html","downloadUrl":"https://play.google.com/store/apps/details?id=com.jsdev.bodylog.bmiweight","image":"https://jsdevmobile.com/assets/img/bodylog.png","author":{"@type":"Organization","name":"JSDev"},"inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>
+:root{--navy:#102b55;--blue:#2457a6;--blue2:#3678d8;--ink:#17243a;--muted:#64748b;--bg:#f5f8fc;--line:#e4ebf4}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}a{color:inherit}.site-header{background:#102b55;color:#fff}.topbar{max-width:1160px;margin:auto;padding:15px 24px;display:flex;align-items:center;gap:12px}.logo{width:40px;height:40px;object-fit:contain}.brand{font-size:1.15rem;font-weight:800;letter-spacing:.02em}.language{margin-left:auto;display:flex;gap:12px;font-size:.88rem}.language a{color:#dbeafe;text-decoration:none}.language a[aria-current=page]{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:5px}.main-nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav-inner{max-width:1160px;margin:auto;padding:12px 24px;display:flex;justify-content:center;gap:26px;flex-wrap:wrap}.main-nav a{text-decoration:none;color:#31527f;font-size:.93rem;font-weight:650}.main-nav a:hover{color:var(--blue2)}main{overflow:hidden}.container{width:min(1120px,calc(100% - 40px));margin:auto}.hero{padding:76px 0 66px;background:radial-gradient(ellipse at 78% 25%,#dceaff 0,transparent 37%),linear-gradient(135deg,#f8fbff,#edf4ff)}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e4efff;color:#2457a6;border:1px solid #d1e2ff;padding:7px 13px;border-radius:999px;font-size:.82rem;font-weight:750}.hero h1{font-size:clamp(2.3rem,5vw,4.1rem);line-height:1.08;letter-spacing:-.045em;color:var(--navy);margin:20px 0}.hero-copy{font-size:1.12rem;color:#52647d;max-width:600px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-radius:12px;padding:14px 21px;font-weight:750;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--blue);color:#fff;box-shadow:0 9px 22px #2457a633}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d7e2f0}.hero-note{font-size:.85rem;color:#718096;margin-top:16px}.hero-visual{display:flex;justify-content:center;align-items:center;position:relative;min-height:390px}.phone{width:min(270px,75%);padding:10px;background:#101827;border:1px solid #26364d;border-radius:35px;box-shadow:0 28px 65px #17345b35;transform:rotate(2deg);position:relative;z-index:1}.phone img{display:block;width:100%;height:auto;border-radius:27px}.floating-tag{position:absolute;z-index:2;max-width:48%;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 15px;box-shadow:0 12px 30px #17345b18;font-size:.84rem;font-weight:750;color:#29476e;line-height:1.35}.tag-top{top:40px;right:0}.tag-bottom{bottom:38px;left:0}.trust-strip{background:#fff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:22px 0}.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;color:#425875;font-size:.9rem;font-weight:650;text-align:center}.trust-icon{font-size:1.25rem}.section{padding:78px 0}.section-white{background:#fff}.section-heading{text-align:center;max-width:760px;margin:0 auto 42px}.kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem}.section h2{font-size:clamp(1.8rem,3vw,2.65rem);line-height:1.2;letter-spacing:-.03em;color:var(--navy);margin:10px 0 13px}.section-heading p{color:var(--muted);margin:0}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 5px 20px #1b3a6208}.section-white .feature{background:#f9fbfe}.feature-icon{width:46px;height:46px;border-radius:14px;background:#e8f1ff;display:grid;place-items:center;font-size:1.35rem}.feature h3{color:var(--navy);margin:15px 0 7px;font-size:1.08rem}.feature p{color:var(--muted);margin:0;font-size:.94rem}.highlight-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center;background:#102b55;color:#fff;border-radius:26px;padding:clamp(28px,5vw,55px)}.highlight-panel h2{color:#fff}.highlight-panel p{color:#d2def0}.highlight-list{display:grid;grid-template-columns:1fr 1fr;gap:17px}.highlight-point{display:flex;gap:11px;align-items:flex-start}.highlight-point>span{color:#8fbdff;font-size:1.2rem}.highlight-point strong{display:block;font-size:.94rem}.highlight-point small{display:block;color:#c1d0e4;margin-top:3px}.workflow-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.workflow-copy p{color:var(--muted)}.check-list{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}.check-list li{display:flex;gap:10px;align-items:flex-start}.check-list li:before{content:"✓";display:grid;place-items:center;flex:0 0 23px;height:23px;background:#e4f3eb;color:#17804b;border-radius:50%;font-weight:900;font-size:.82rem}.visual-card{background:linear-gradient(145deg,#e7f0ff,#f8fbff);border:1px solid #dce8f8;border-radius:24px;padding:34px;text-align:center}.visual-card .big-icon{font-size:4.5rem}.visual-card strong{display:block;color:var(--navy);font-size:1.15rem;margin-top:12px}.visual-card p{color:var(--muted);font-size:.92rem}.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:850px;margin:auto}.plan{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}.plan.pro{border:2px solid #8ab7f6;box-shadow:0 14px 35px #2457a615}.plan h3{margin:0;color:var(--navy);font-size:1.25rem}.plan p{color:var(--muted);font-size:.92rem}.plan ul{padding-left:20px;color:#425875}.plan-label{display:inline-block;color:#2457a6;background:#e8f1ff;padding:5px 10px;border-radius:999px;font-size:.76rem;font-weight:800;margin-bottom:12px}.faq{max-width:820px;margin:auto;display:grid;gap:12px}.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 21px}.faq summary{cursor:pointer;color:var(--navy);font-weight:750}.faq details p{color:var(--muted);margin:12px 0 0}.final-cta{background:linear-gradient(135deg,#102b55,#2457a6);color:#fff;border-radius:25px;text-align:center;padding:48px 25px}.final-cta h2{color:#fff;margin:0 0 10px}.final-cta p{color:#d9e6f8;margin:0 auto 22px;max-width:620px}.final-cta .btn{background:#fff;color:#173b70}.site-footer{background:#0b1f3d;color:#d7e3f3;padding:30px 20px;text-align:center}.site-footer p{margin:5px}.site-footer a{color:#a9c9ff;text-decoration:none}.footer-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:.9rem}
+@media(max-width:760px){.topbar{padding:12px 18px}.nav-inner{gap:12px 18px;padding:11px 15px}.hero{padding:48px 0}.hero-grid,.highlight-panel,.workflow-grid{grid-template-columns:1fr;gap:30px}.hero-visual{min-height:350px}.tag-top{top:12px;right:2%}.tag-bottom{bottom:12px;left:2%}.phone{width:220px}.trust-grid{grid-template-columns:1fr 1fr;gap:18px}.trust-item{font-size:.82rem}.feature-grid{grid-template-columns:1fr 1fr}.highlight-list{grid-template-columns:1fr 1fr}.section{padding:58px 0}.plans{grid-template-columns:1fr}.container{width:min(100% - 30px,1120px)}}
+@media(max-width:460px){.feature-grid{grid-template-columns:1fr}.hero h1{font-size:2.4rem}.hero-copy{font-size:1rem}.hero-actions .btn{width:100%}.highlight-list{grid-template-columns:1fr}.floating-tag{font-size:.76rem;padding:9px 11px;max-width:46%}.hero-visual{min-height:330px}.tag-top{top:10px}.tag-bottom{bottom:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
 </head>
-
 <body>
-
-<header class="topbar">
-  <img src="../../assets/img/web2.png" alt="Logo JSDev" class="logo">
-  <span class="brand-title">JSDev</span>
-</header>
-
-<nav class="main-nav">
-<a href="../index.html">Início</a>
-<a href="../index.html#apps">Projetos</a>
-<a href="servicos.html">Serviços</a>
-<a href="../index.html#contacto">Contato</a>
-</nav>
-
+<header class="site-header"><div class="topbar"><img src="../../assets/img/web2.png" alt="JSDev" class="logo" width="40" height="40"><span class="brand">JSDev</span><div class="language" aria-label="Idioma"><a href="/pages/bodylog.html">ES</a><a href="/pt/pages/bodylog.html" aria-current="page">EN</a><a href="/pt/">PT</a></div></div></header>
+<nav class="main-nav" aria-label="Main navigation"><div class="nav-inner"><a href="../index.html">Início</a><a href="../index.html#sobre">Sobre</a><a href="../index.html#apps">Projetos</a><a href="servicos.html">Serviços</a><a href="../index.html#contato">Contato</a></div></nav>
 <main>
-  <article class="card">
-    <h1>BodyLog – Emagrecer, contar calorias e controlar seu progresso diário</h1>
-
-    <img src="../../assets/img/bodylog-en.png" alt="Ícone do aplicativo BodyLog para Android"
-      class="app-image"
-      loading="lazy"
-    >
-
-<p style="text-align:center; max-width:720px; margin:20px auto; font-size:1.05rem;">
-  <strong>BodyLog ajuda você a emagrecer, controlar suas calorias e acompanhar seu progresso diário de forma simples e privada.</strong>
-  Registre suas refeições, calcule seu IMC, estime seu gasto energético e visualize se está em <strong>déficit ou superávit calórico</strong> em um único aplicativo Android.
-  Além disso, você pode <strong>contar calorias facilmente em cada refeição do dia</strong> para manter um acompanhamento mais claro dos seus hábitos alimentares.
-</p>
-
-    <h2>O que é o BodyLog?</h2>
-<section>
-<p>
-<strong>BodyLog</strong> é um aplicativo Android simples e prático criado para ajudar você a organizar seus registros de alimentação, peso e bem-estar em um só lugar.
-</p>
-
-<p>
-Se você quer controlar sua ingestão calórica, acompanhar a tendência do seu peso ou manter um histórico claro do seu progresso, o BodyLog oferece uma forma rápida e organizada de registrar suas informações diárias.
-</p>
-
-<p>
-O aplicativo permite adicionar refeições por período do dia, calcular indicadores orientativos como <strong>IMC, TMB e GET</strong> e visualizar o balanço energético ao longo do tempo. Todos os dados são armazenados localmente no seu dispositivo para manter suas informações pessoais sob seu controle.
-</p>
-</section>
-
-
-
-<div class="cta-container">
-        <a href="https://play.google.com/store/apps/details?id=com.jsdev.bodylog.bmiweight" 
-	target="_blank" 
-	rel="noopener" 
-	class="button"> Baixar BodyLog Grátis </a>
-</div>
-
-<section>
-    <h2>Principais funções e benefícios para o seu bem-estar</h2>
-    <div class="features-grid">
-
-    <article class="feature-item">
-  <strong>📊 Cálculo de IMC:</strong> obtenha seu Índice de Massa Corporal instantaneamente usando seu peso e altura atuais.
-</article>
-
-<article class="feature-item">
-  <strong>🍽️ Diário de calorias:</strong> registre café da manhã, almoço, lanche, snacks e jantar com um sistema rápido e organizado.
-</article>
-
-<article class="feature-item">
-  <strong>🔥 Estimativa de TMB e GET:</strong> calcule de forma orientativa sua Taxa Metabólica Basal e seu Gasto Energético Total conforme seu nível de atividade física.
-</article>
-
-<article class="feature-item">
-  <strong>⚖️ Balanço energético:</strong> compare as calorias consumidas com o gasto estimado para acompanhar seu déficit ou superávit calórico.
-</article>
-
-<article class="feature-item">
-  <strong>📈 Progresso visual:</strong> visualize a evolução do seu peso e dos seus registros ao longo do tempo com gráficos simples e claros.
-</article>
-
-<article class="feature-item">
-  <strong>📂 Histórico e exportação:</strong> mantenha um registro organizado a longo prazo e exporte seus dados com data e hora.
-</article>
-  </div>
-
-<div class="feature-item" style="width: 100%;">
-  <strong>🔒 Armazenamento local 100% privado:</strong> todas as informações, horários e imagens ficam exclusivamente na memória interna do seu dispositivo.
-</div>
-</section>
-
-<section>
-  <h2>Como o BodyLog funciona?</h2>
-
-  <p>O BodyLog foi pensado para que o registro diário leve apenas alguns segundos:</p>
-
-<ol>
-  <li><strong>Complete seu perfil:</strong> informe peso, altura, idade e nível de atividade física.</li>
-  <li><strong>Registre suas refeições:</strong> adicione as calorias de cada refeição do dia.</li>
-  <li><strong>Consulte seus indicadores:</strong> IMC, TMB e GET são calculados automaticamente de forma orientativa.</li>
-  <li><strong>Revise seu progresso:</strong> acompanhe a tendência do seu peso e o balanço energético acumulado.</li>
-</ol>
-</section>
-
-<section>
-  <h2>Quer emagrecer de forma organizada?</h2>
-
-  <p>O BodyLog foi especialmente desenvolvido para quem deseja <strong>controlar a ingestão calórica diária e acompanhar a tendência do peso</strong> sem complicações.</p>
-
-<ul>
-  <li>Registre as calorias de cada refeição</li>
-  <li>Calcule seu IMC</li>
-  <li>Estime seu gasto energético diário</li>
-  <li>Visualize seu déficit ou superávit calórico</li>
-  <li>Acompanhe a evolução do seu peso ao longo do tempo</li>
-</ul>
-
-<p>Manter um registro consistente pode ajudar você a compreender melhor seus hábitos alimentares e tomar decisões mais conscientes sobre alimentação e atividade física.</p>
-
-</section>
-
-<div class="info-box">
-  <strong>🔒 Privacidade e controle:</strong>
-  O BodyLog não exige conta, assinatura nem armazenamento obrigatório em nuvem. Seus registros de peso, calorias e bem-estar permanecem no seu dispositivo e podem ser exportados quando quiser.
-</div>
-
-<section>
-  <h2>Perguntas Frequentes (FAQ)</h2>
-
-  <h3>O BodyLog serve para emagrecer?</h3>
-  <p>Sim. Ele pode ajudar você a <strong>registrar sua ingestão calórica e visualizar seu balanço energético</strong>, mas não substitui a orientação de um profissional de saúde.</p>
-
-  <h3>Posso usar para ganhar peso ou manter o peso?</h3>
-  <p>Sim. O aplicativo é útil para objetivos de perda, manutenção ou ganho de peso, pois permite comparar calorias consumidas e gasto estimado.</p>
-
-  <h3>Preciso de internet?</h3>
-  <p>Não. As principais funções funcionam localmente no dispositivo.</p>
-
-  <h3>Quão precisos são os cálculos de IMC, TMB e GET?</h3>
-  <p>O BodyLog utiliza fórmulas amplamente conhecidas e aceitas para fornecer valores orientativos. Cada cálculo possui um nível de precisão diferente:</p>
-
-<ul>
-  <li><strong>IMC:</strong> o cálculo matemático é exato a partir do peso e da altura informados, mas sua interpretação nem sempre reflete a composição corporal real.</li>
-
-  <li><strong>TMB:</strong> é estimada por fórmulas reconhecidas, como Mifflin-St Jeor ou Harris-Benedict, oferecendo uma aproximação útil.</li>
-
-  <li><strong>GET:</strong> é calculado com base na TMB e no nível de atividade física selecionado, podendo variar conforme hábitos e características individuais.</li>
-</ul>
-<br>
-<p>Por isso, os resultados devem ser entendidos como <strong>estimativas orientativas para acompanhamento pessoal</strong> e não como avaliação médica ou nutricional individual.</p>
-
-<h3>O BodyLog ajuda a acompanhar um déficit calórico?</h3>
-<p>Sim. O aplicativo permite registrar as calorias consumidas e compará-las com o gasto energético estimado para visualizar se você está em <strong>déficit, manutenção ou superávit calórico</strong>.</p>
-
-<h3>Posso exportar meus registros?</h3>
-<p>Sim. Você pode exportar seu histórico com data e hora para guardar ou analisar suas informações.</p>
-</section>
-
-<section class="disclaimer-box">
-  <h2>Aviso importante</h2>
-
-<p>O BodyLog foi desenvolvido exclusivamente para <strong>organização pessoal, automonitoramento e informação geral</strong>.</p>
-
-<p>Os cálculos de IMC, TMB, GET e balanço energético são estimativas matemáticas e <strong>não constituem aconselhamento médico, diagnóstico ou tratamento</strong>.</p>
-
-<p>Em caso de dúvidas sobre nutrição, peso, metabolismo ou saúde, consulte sempre um médico, nutricionista ou profissional de saúde qualificado.</p>
-</section>
-
-  </article>
+<section class="hero"><div class="container hero-grid"><div><span class="eyebrow">✦ Alimentação e acompanhamento para Android</span><h1>Entenda seus hábitos. Acompanhe sua evolução.</h1><p class="hero-copy">O BodyLog reúne seu diário alimentar, o acompanhamento de calorias e macronutrientes e o registro de peso em um só aplicativo. Você também pode analisar alimentos com inteligência artificial para facilitar o registro de cada refeição.</p><div class="hero-actions"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.jsdev.bodylog.bmiweight" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play" aria-hidden="true"></i>Baixar grátis</a><a class="btn btn-secondary" href="#features">Conhecer recursos</a></div><p class="hero-note">Disponível para Android · A análise de alimentos com IA requer conexão com a internet.</p></div><div class="hero-visual"><div class="floating-tag tag-top">🍽️ Diário alimentar e macros</div><div class="phone"><img src="../../assets/img/bodylog.png" alt="BodyLog Android app icon" width="512" height="512" fetchpriority="high"></div><div class="floating-tag tag-bottom">✨ Análise de alimentos com IA</div></div></div></section>
+<section class="trust-strip" aria-label="Principais recursos"><div class="container trust-grid"><div class="trust-item"><span class="trust-icon">📸</span>Análise de alimentos com IA</div><div class="trust-item"><span class="trust-icon">🔥</span>Calorias e macros</div><div class="trust-item"><span class="trust-icon">⚖️</span>Controle de peso</div><div class="trust-item"><span class="trust-icon">📈</span>Progresso e objetivos</div></div></section>
+<section class="section" id="features"><div class="container"><div class="section-heading"><span class="kicker">Diário alimentar and weight tracking</span><h2>As ferramentas para manter um registro organizado</h2><p>Organize suas refeições, consulte seus indicadores e acompanhe como seus hábitos evoluem ao longo do tempo.</p></div><div class="feature-grid"><article class="feature"><div class="feature-icon" aria-hidden="true">📸</div><h3>Analisador de alimentos com IA</h3><p>Tire uma foto, escolha uma imagem ou descreva o que comeu. O BodyLog estima alimentos, porções, calorias e macronutrientes para ajudar a registrar sua refeição.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">🍽️</div><h3>Diário alimentar</h3><p>Registre café da manhã, almoço, lanches, jantar e outras refeições para manter sua alimentação organizada durante o dia.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">🥑</div><h3>Calories and macronutrients</h3><p>Consulte calorias, proteínas, carboidratos e gorduras, junto com seu balanço alimentar diário.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">⚖️</div><h3>Controle de peso</h3><p>Registre seu peso, defina uma meta e acompanhe sua evolução em um histórico visual.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">📊</div><h3>Indicadores corporais</h3><p>Consulte estimativas de IMC, taxa metabólica basal e gasto energético diário total como referências gerais para seu acompanhamento.</p></article><article class="feature"><div class="feature-icon" aria-hidden="true">⏱️</div><h3>Tempo de jejum</h3><p>Acompanhe o tempo de jejum e consulte as informações pelo aplicativo ou widget.</p></article></div></div></section>
+<section class="section section-white"><div class="container"><div class="highlight-panel"><div><span class="kicker" style="color:#9cc5ff">Registro alimentar mais rápido</span><h2>Da refeição ao diário em menos etapas.</h2><p>Quando não quiser inserir cada alimento manualmente, a análise com IA pode fornecer uma estimativa inicial do que está no seu prato. Revise o resultado e ajuste os dados antes de adicioná-los ao diário.</p></div><div class="highlight-list"><div class="highlight-point"><span aria-hidden="true">✓</span><div><strong>Foto ou descrição</strong><small>Escolha uma imagem ou descreva o que comeu para iniciar a análise.</small></div></div><div class="highlight-point"><span aria-hidden="true">✓</span><div><strong>Porções estimadas</strong><small>Tenha uma estimativa dos alimentos identificados e suas quantidades.</small></div></div><div class="highlight-point"><span aria-hidden="true">✓</span><div><strong>Calorias e macros</strong><small>Review the estimated nutritional values of your meal.</small></div></div><div class="highlight-point"><span aria-hidden="true">✓</span><div><strong>Você mantém o controle</strong><small>Revise e corrija as informações antes de salvar.</small></div></div></div></div></div></section>
+<section class="section"><div class="container workflow-grid"><div class="workflow-copy"><span class="kicker">Acompanhe no seu ritmo</span><h2>Pequenos registros diários. Uma visão mais completa.</h2><p>O BodyLog reúne suas informações do dia a dia em um só lugar, sem transformar o acompanhamento em uma tarefa complicada.</p><ul class="check-list"><li>Registre suas refeições ao longo do dia</li><li>Compare as calorias consumidas com suas metas diárias</li><li>Acompanhe proteínas, carboidratos e gorduras</li><li>Registre seu peso e acompanhe sua evolução</li><li>Defina metas de peso e acompanhe seu progresso</li></ul><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.jsdev.bodylog.bmiweight" target="_blank" rel="noopener noreferrer">Download BodyLog</a></div><div class="visual-card"><div class="big-icon" aria-hidden="true">📈</div><strong>Seu progresso com contexto</strong><p>Refeições, calorias, macros e peso reunidos para revisar seus registros e identificar tendências.</p></div></div></section>
+<section class="section section-white"><div class="container"><div class="section-heading"><span class="kicker">Comece grátis</span><h2>Escolha como usar a análise de alimentos com IA</h2><p>Comece com análises gratuitas e amplie seu uso com as opções disponíveis no aplicativo.</p></div><div class="plans"><article class="plan"><span class="plan-label">Grátis</span><h3>BodyLog Grátis</h3><p>Ferramentas para organizar seu diário alimentar e acompanhar seu peso.</p><ul><li>Diário alimentar e calorias</li><li>Acompanhamento de peso e metas</li><li>Indicadores e balanço diário</li><li>5 análises gratuitas de alimentos com IA</li></ul></article><article class="plan pro"><span class="plan-label">Premium</span><h3>Mais análises com IA</h3><p>Opções para quem deseja usar a análise de alimentos com mais frequência.</p><ul><li>Assinaturas Premium com uma cota de análises incluída</li><li>Pacotes de créditos adicionais</li><li>Consulte saldo e uso no aplicativo</li><li>Recursos Premium no BodyLog</li></ul><strong>Planos e pacotes disponíveis no aplicativo</strong></article></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><span class="kicker">Perguntas frequentes</span><h2>Registro alimentar, IA e seus indicadores</h2></div><div class="faq"><details><summary>Como funciona a análise de alimentos com IA?</summary><p>Você pode tirar uma foto, escolher uma imagem ou descrever sua refeição. O BodyLog usa inteligência artificial para estimar alimentos, porções, calorias e macronutrientes. Os resultados são estimativas e devem ser revisados antes de salvar.</p></details><details><summary>Preciso de internet para analisar uma refeição?</summary><p>Yes. Análise de alimentos com IA requires an internet connection. Other tracking features may remain available depending on the app and the data saved on your device.</p></details><details><summary>Posso usar o BodyLog para perder, ganhar ou manter peso?</summary><p>Você pode definir uma meta de peso e usar seu diário alimentar e histórico para acompanhar sua evolução, seja para perder, ganhar ou manter peso.</p></details><details><summary>O que significam IMC, TMB e GET?</summary><p>O IMC relaciona peso e altura. A TMB estima a energia que o corpo utiliza em repouso, enquanto o GET estima o gasto energético diário de acordo com o nível de atividade. São referências gerais, não avaliações médicas ou nutricionais individuais.</p></details><details><summary>Os resultados da análise com IA são exatos?</summary><p>Não. A IA fornece estimativas que podem variar conforme a imagem, os ingredientes, o preparo e o tamanho real das porções. Revise e ajuste os resultados quando necessário.</p></details><details><summary>Como funcionam as análises gratuitas, o Premium e os créditos?</summary><p>BodyLog includes 5 free analyses. Premium subscriptions and credit packages are also available and can be checked and managed in the app. Current terms and balances are displayed within the app.</p></details></div></div></section>
+<section class="section"><div class="container"><div class="final-cta"><h2>Comece a acompanhar seu progresso.</h2><p>Baixe o BodyLog e reúna seu diário alimentar, o acompanhamento de calorias e seu histórico de peso em um só lugar.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.jsdev.bodylog.bmiweight" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play" aria-hidden="true"></i>Baixar no Google Play</a></div></div></section>
 </main>
-
-<footer>
-  <p>© <span id="year"></span> JSDev – Desenvolvimento de Apps Android e Sites Web</p>
-  <p>
-<a href="privacidade.html">Política de Privacidade</a>
-</p>
-</footer>
-
-<script>    document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-<!-- Rich Snippet -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "BodyLog",
-  "operatingSystem": "ANDROID",
-  "applicationCategory": "HealthApplication",
-  "url": "https://play.google.com/store/apps/details?id=com.jsdev.bodylog.bmiweight",
-  "description": "Aplicativo Android gratuito para emagrecer, contar calorias, calcular IMC, estimar TMB e acompanhar o déficit calórico e o progresso diário de forma simples e privada.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "USD"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "JSDev"
-  }
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "O BodyLog serve para emagrecer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sim. Ele pode ajudar você a registrar sua ingestão calórica e visualizar seu balanço energético, mas não substitui a orientação de um profissional de saúde."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Posso usar o BodyLog para ganhar peso ou manter o peso?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sim. O aplicativo pode ser usado para objetivos de perda, manutenção ou ganho de peso, comparando as calorias consumidas com o gasto energético estimado."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Preciso de internet para usar o BodyLog?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Não. As principais funções funcionam localmente no dispositivo. A exportação de dados não requer conexão permanente com a internet."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quão precisos são os cálculos de IMC, TMB e GET?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O IMC é calculado matematicamente a partir do peso e da altura informados, embora sua interpretação possa não refletir a composição corporal real. A TMB e o GET são estimativas baseadas em fórmulas reconhecidas e no nível de atividade selecionado, podendo diferir das necessidades energéticas reais de cada pessoa."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "O BodyLog ajuda a acompanhar um déficit calórico?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sim. O BodyLog permite registrar as calorias consumidas e compará-las com o gasto energético estimado para visualizar se o usuário está em déficit, manutenção ou superávit calórico."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Posso exportar meus registros?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sim. O BodyLog permite exportar o histórico de registros com data e hora para salvar ou analisar as informações."
-      }
-    }
-  ]
-}
-</script>
+<footer class="site-footer"><p>© <span id="year"></span> JSDev · Desenvolvimento de aplicativos Android e sites</p><div class="footer-links"><a href="politica-de-privacidade.html">Política de privacidade</a><a href="../index.html">JSDev</a></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Como funciona a análise de alimentos com IA?","acceptedAnswer":{"@type":"Answer","text":"Users can take a photo, choose an image or describe a meal. BodyLog uses artificial intelligence to estimate foods, portions, calories and macronutrients. Results should be reviewed before saving."}},{"@type":"Question","name":"Preciso de internet para analisar uma refeição?","acceptedAnswer":{"@type":"Answer","text":"Yes. Análise de alimentos com IA requires an internet connection."}},{"@type":"Question","name":"Posso usar o BodyLog para perder, ganhar ou manter peso?","acceptedAnswer":{"@type":"Answer","text":"Users can set a weight goal and use the food diary and history to follow their progress."}},{"@type":"Question","name":"Os resultados da análise com IA são exatos?","acceptedAnswer":{"@type":"Answer","text":"No. AI provides estimates that may vary depending on the image, ingredients, preparation and actual portion sizes."}}]}</script>
 </body>
 </html>
