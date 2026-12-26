@@ -1002,6 +1002,33 @@
       *,*:before,*:after { transition:none!important; }
     }
 
+  
+    /* Keep navigation dropdowns above the hero and prevent clipping */
+    .main-nav {
+      position:relative;
+      z-index:700;
+      overflow:visible;
+    }
+    .main-nav .dropdown { position:relative; }
+    .main-nav .dropdown-content {
+      z-index:710;
+      top:calc(100% + 8px);
+      min-width:210px;
+    }
+    .main-nav .dropdown:hover,
+    .main-nav .dropdown:focus-within { z-index:711; }
+    @media(max-width:760px) {
+      .main-nav {
+        position:relative;
+        z-index:700;
+        flex-wrap:wrap;
+        justify-content:center;
+        overflow:visible;
+        white-space:normal;
+      }
+      .main-nav .dropdown-content { top:calc(100% + 6px); }
+    }
+
   </style>
 
 
