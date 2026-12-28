@@ -618,6 +618,16 @@ a:focus-visible,button:focus-visible {
   *,*:before,*:after { transition:none!important; }
 }
 
+
+/* Mobile dropdown: prevent the horizontal nav scroller from clipping menus. */
+.main-nav .dropdown.is-open > .dropdown-content { display:block; }
+.main-nav .dropdown > span { cursor:pointer; }
+@media (max-width:760px) {
+  .main-nav { overflow:visible; flex-wrap:wrap; white-space:normal; justify-content:center; align-items:center; }
+  .main-nav .dropdown:hover > .dropdown-content { display:none; }
+  .main-nav .dropdown.is-open > .dropdown-content { display:block; }
+  .main-nav .dropdown-content { top:calc(100% + 6px); left:0; z-index:1000; }
+}
 </style>
 </head>
 
@@ -844,6 +854,51 @@ const menu=document.getElementById("sideMenu");
 menu.style.display=menu.style.display==="block"?"none":"block";
 }
 
+</script>
+
+
+<script>
+(() => {
+  const nav = document.querySelector(".main-nav");
+  if (!nav) return;
+  const closeDropdowns = (except = null) => {
+    nav.querySelectorAll(".dropdown.is-open").forEach(dropdown => {
+      if (dropdown !== except) {
+        dropdown.classList.remove("is-open");
+        const trigger = dropdown.querySelector(":scope > span");
+        if (trigger) trigger.setAttribute("aria-expanded", "false");
+      }
+    });
+  };
+  nav.querySelectorAll(".dropdown > span").forEach(trigger => {
+    trigger.setAttribute("role", "button");
+    trigger.setAttribute("tabindex", "0");
+    trigger.setAttribute("aria-expanded", "false");
+  });
+  const toggleDropdown = trigger => {
+    const dropdown = trigger.parentElement;
+    const willOpen = !dropdown.classList.contains("is-open");
+    closeDropdowns(dropdown);
+    dropdown.classList.toggle("is-open", willOpen);
+    trigger.setAttribute("aria-expanded", String(willOpen));
+  };
+  nav.addEventListener("click", event => {
+    const trigger = event.target.closest(".dropdown > span");
+    if (!trigger || !nav.contains(trigger)) return;
+    event.preventDefault();
+    toggleDropdown(trigger);
+  });
+  nav.addEventListener("keydown", event => {
+    const trigger = event.target.closest(".dropdown > span");
+    if (trigger && (event.key === "Enter" || event.key === " ")) {
+      event.preventDefault();
+      toggleDropdown(trigger);
+    } else if (event.key === "Escape") closeDropdowns();
+  });
+  document.addEventListener("click", event => {
+    if (!nav.contains(event.target)) closeDropdowns();
+  });
+})();
 </script>
 
 </body>
